@@ -1,0 +1,81 @@
+<UserControl x:Class="Stowage.App.Views.CaptionButtons"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:l="clr-namespace:Stowage.App.Localization"
+             x:Name="Root" Focusable="False" Height="36" WindowChrome.IsHitTestVisibleInChrome="True">
+    <UserControl.Resources>
+        <Style x:Key="CaptionButton" TargetType="Button">
+            <Setter Property="Width" Value="46" />
+            <Setter Property="Height" Value="36" />
+            <!-- As in other windows, the keyboard uses the system menu instead. -->
+            <Setter Property="Focusable" Value="False" />
+            <Setter Property="ToolTip" Value="{Binding (AutomationProperties.Name), RelativeSource={RelativeSource Self}}" />
+            <Setter Property="Foreground" Value="{DynamicResource Ink}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}">
+                            <Path Data="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}" Width="12" Height="12" HorizontalAlignment="Center" VerticalAlignment="Center"
+                                  Stroke="{TemplateBinding Foreground}" StrokeThickness="1" />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsActive, RelativeSource={RelativeSource AncestorType=Window}}" Value="False">
+                    <Setter Property="Foreground" Value="{DynamicResource Muted}" />
+                </DataTrigger>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource Hover}" />
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource Pressed}" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="WindowButton" TargetType="Button" BasedOn="{StaticResource CaptionButton}">
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsCloseOnly, ElementName=Root}" Value="True">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Resources>
+    <StackPanel Orientation="Horizontal">
+        <Button Click="OnMinimize" Style="{StaticResource WindowButton}" AutomationProperties.Name="{l:Text WindowMinimize}">
+            <StreamGeometry>M1,6.5 H11</StreamGeometry>
+        </Button>
+        <Button x:Name="MaximizeButton" Click="OnMaximize">
+            <Button.Style>
+                <Style TargetType="Button" BasedOn="{StaticResource WindowButton}">
+                    <Setter Property="AutomationProperties.Name" Value="{l:Text WindowMaximize}" />
+                    <Setter Property="Content" Value="M1.5,3 A1.5,1.5 0 0 1 3,1.5 H9 A1.5,1.5 0 0 1 10.5,3 V9 A1.5,1.5 0 0 1 9,10.5 H3 A1.5,1.5 0 0 1 1.5,9 Z" />
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding WindowState, RelativeSource={RelativeSource AncestorType=Window}}" Value="Maximized">
+                            <Setter Property="AutomationProperties.Name" Value="{l:Text WindowRestore}" />
+                            <Setter Property="Content" Value="M1.5,5 A1.5,1.5 0 0 1 3,3.5 H7 A1.5,1.5 0 0 1 8.5,5 V9 A1.5,1.5 0 0 1 7,10.5 H3 A1.5,1.5 0 0 1 1.5,9 Z M3.5,1.5 H8.5 A2,2 0 0 1 10.5,3.5 V8.5" />
+                        </DataTrigger>
+                        <!-- Windows handles the mouse over this button, see the code. -->
+                        <Trigger Property="Tag" Value="Hot">
+                            <Setter Property="Background" Value="{DynamicResource Hover}" />
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+        </Button>
+        <Button Click="OnClose" AutomationProperties.Name="{l:Text Close}">
+            <Button.Style>
+                <Style TargetType="Button" BasedOn="{StaticResource CaptionButton}">
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#C42B1C" />
+                            <Setter Property="Foreground" Value="White" />
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+            <StreamGeometry>M1.5,1.5 L10.5,10.5 M10.5,1.5 L1.5,10.5</StreamGeometry>
+        </Button>
+    </StackPanel>
+</UserControl>

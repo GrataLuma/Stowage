@@ -1,0 +1,28 @@
+<UserControl x:Class="Stowage.App.Views.ResultHeader"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="clr-namespace:Stowage.App.Views"
+             x:Name="Root" Focusable="False">
+    <StackPanel>
+        <TextBlock Text="{Binding Title, ElementName=Root}" Style="{StaticResource Title}" AutomationProperties.LiveSetting="Assertive" AutomationProperties.AutomationId="ResultTitle" />
+        <!-- The full capsule from the progress, now closed by a sign. The title says the same for screen readers. -->
+        <Grid Margin="0,22,0,24">
+            <v:Capsule Value="1" HasTwoParts="{Binding HasTwoPhases}" IsSecondPart="True" />
+            <Ellipse Width="112" Height="112" Fill="{DynamicResource Ground}" Margin="0,-20" />
+            <Border Width="96" Height="96" CornerRadius="48" Background="{DynamicResource Badge}" BorderBrush="{DynamicResource Outline}" BorderThickness="1" Margin="0,-12">
+                <Path Width="48" Height="48" StrokeThickness="5" Stroke="{DynamicResource BadgeInk}">
+                    <Path.Style>
+                        <Style TargetType="Path" BasedOn="{StaticResource Icon}">
+                            <Setter Property="Data" Value="{StaticResource CheckIcon}" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsWarning, ElementName=Root}" Value="True">
+                                    <Setter Property="Data" Value="{StaticResource WarningIcon}" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Path.Style>
+                </Path>
+            </Border>
+        </Grid>
+    </StackPanel>
+</UserControl>

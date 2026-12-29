@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TabBackup" xml:space="preserve"><value>Zálohovat</value></data>
+  <data name="TabRestore" xml:space="preserve"><value>Obnovit</value></data>
+  <data name="Help" xml:space="preserve"><value>Nápověda</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Složka…</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>Soubor…</value></data>
+  <data name="Choose" xml:space="preserve"><value>Vybrat…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Zrušit</value></data>
+  <data name="Close" xml:space="preserve"><value>Zavřít</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Nezavírat</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimalizovat</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maximalizovat</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Zmenšit okno</value></data>
+  <data name="Language" xml:space="preserve"><value>Jazyk</value></data>
+  <data name="LanguageOfWindows" xml:space="preserve"><value>Podle Windows</value></data>
+  <data name="CopyFailed" xml:space="preserve"><value>Schránku právě používá jiný program. Zkuste to znovu.</value></data>
+  <data name="SourceTitle" xml:space="preserve"><value>Co zálohovat</value></data>
+  <data name="SourceHint" xml:space="preserve"><value>Přetáhněte sem složku nebo soubor, nebo je vyberte.</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Heslo</value></data>
+  <data name="PasswordHint" xml:space="preserve"><value>Alespoň {0} znaků. Nejbezpečnější je vygenerované heslo: {1} náhodných slov, která si můžete vytisknout a uložit na bezpečné místo.</value></data>
+  <data name="Password" xml:space="preserve"><value>Heslo</value></data>
+  <data name="PasswordAgain" xml:space="preserve"><value>Heslo znovu</value></data>
+  <data name="ShowPassword" xml:space="preserve"><value>Zobrazit heslo</value></data>
+  <data name="Generate" xml:space="preserve"><value>Vygenerovat</value></data>
+  <data name="CopyPassword" xml:space="preserve"><value>Kopírovat heslo</value></data>
+  <data name="PrintPassword" xml:space="preserve"><value>Vytisknout…</value></data>
+  <data name="PasswordSaved" xml:space="preserve"><value>Toto heslo mám uložené na bezpečném místě</value></data>
+  <data name="NeedPasswordSaved" xml:space="preserve"><value>Vygenerované heslo si nejdřív uložte. Vytiskněte ho, zkopírujte do správce hesel, nebo opište.</value></data>
+  <data name="OutputTitle" xml:space="preserve"><value>Kam zálohu uložit</value></data>
+  <data name="OutputHint" xml:space="preserve"><value>Například na USB disk nebo do složky, která se synchronizuje s cloudem.</value></data>
+  <data name="StartBackup" xml:space="preserve"><value>Zálohovat</value></data>
+  <data name="NeedSource" xml:space="preserve"><value>Vyberte, co chcete zálohovat.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Zadejte heslo.</value></data>
+  <data name="NeedLongerPassword" xml:space="preserve"><value>Heslo je příliš krátké. Musí mít alespoň {0} znaků.</value></data>
+  <data name="NeedSamePasswords" xml:space="preserve"><value>Hesla se neshodují.</value></data>
+  <data name="NeedOutput" xml:space="preserve"><value>Vyberte, kam zálohu uložit.</value></data>
+  <data name="NeedBackupFile" xml:space="preserve"><value>Vyberte zálohu, kterou chcete obnovit.</value></data>
+  <data name="NeedTarget" xml:space="preserve"><value>Vyberte, kam soubory obnovit.</value></data>
+  <data name="DropOnlyOne" xml:space="preserve"><value>Najednou lze zálohovat jen jednu položku. Dejte je nejdřív do jedné složky.</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Počítám soubory…</value></data>
+  <data name="AnalysisSummary" xml:space="preserve"><value>Souborů: {0}, složek: {1}, velikost: {2}</value></data>
+  <data name="AnalysisCloud" xml:space="preserve"><value>Soubory uložené jen v cloudu: {0} ({1}). Nejdřív se stáhnou do tohoto počítače.</value></data>
+  <data name="AnalysisLinks" xml:space="preserve"><value>Odkazy, které se vynechají: {0}. Odkazy se nikdy nenásledují.</value></data>
+  <data name="AnalysisProblems" xml:space="preserve"><value>Položky, které nelze zálohovat: {0}. Aplikace se na každou zeptá.</value></data>
+  <data name="AnalysisSpace" xml:space="preserve"><value>Nedostatek volného místa. Záloha potřebuje {0}, ale k dispozici je jen {1}.</value></data>
+  <data name="AnalysisFileLimit" xml:space="preserve"><value>Záloha by měla {0}, ale tento disk používá formát FAT32, který dovoluje soubory jen do 4 GB. Vyberte disk s formátem exFAT nebo NTFS.</value></data>
+  <data name="PhasePreparing" xml:space="preserve"><value>Příprava…</value></data>
+  <data name="PhaseEncrypting" xml:space="preserve"><value>Krok 1 ze 2: šifrování</value></data>
+  <data name="PhaseVerifying" xml:space="preserve"><value>Krok 2 ze 2: ověřování</value></data>
+  <data name="PhaseRestoring" xml:space="preserve"><value>Dešifrování a obnova</value></data>
+  <data name="PhaseCancelling" xml:space="preserve"><value>Ruším…</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B KB MB GB TB</value></data>
+  <data name="ProgressBytes" xml:space="preserve"><value>{0} z {1}</value></data>
+  <data name="Progress" xml:space="preserve"><value>Průběh</value></data>
+  <data name="BackupCancelled" xml:space="preserve"><value>Záloha byla zrušena. Žádný soubor nevznikl.</value></data>
+  <data name="RestoreCancelled" xml:space="preserve"><value>Obnova byla zrušena. Nic se neobnovilo.</value></data>
+  <data name="BackupComplete" xml:space="preserve"><value>Záloha je vytvořená a ověřená</value></data>
+  <data name="BackupIncomplete" xml:space="preserve"><value>Záloha je ověřená, ale není úplná</value></data>
+  <data name="BackupIncompleteDetail" xml:space="preserve"><value>Položky, které v záloze nejsou: {0}</value></data>
+  <data name="BackupResultDetail" xml:space="preserve"><value>Souborů: {0}, složek: {1}, velikost zálohy: {2}</value></data>
+  <data name="EjectHint" xml:space="preserve"><value>Pokud je záloha na USB disku, před odpojením použijte ve Windows „Bezpečně odebrat hardware“.</value></data>
+  <data name="ShowInFolder" xml:space="preserve"><value>Zobrazit ve složce</value></data>
+  <data name="CopyFile" xml:space="preserve"><value>Kopírovat soubor</value></data>
+  <data name="FileCopied" xml:space="preserve"><value>Soubor je ve schránce. Můžete ho vložit do složky.</value></data>
+  <data name="PasswordCopied" xml:space="preserve"><value>Heslo je ve schránce.</value></data>
+  <data name="AnotherBackup" xml:space="preserve"><value>Další záloha</value></data>
+  <data name="RestoreFileTitle" xml:space="preserve"><value>Kterou zálohu obnovit</value></data>
+  <data name="RestoreFileHint" xml:space="preserve"><value>Přetáhněte sem soubor .age, nebo ho vyberte.</value></data>
+  <data name="BackupSize" xml:space="preserve"><value>Velikost zálohy: {0}</value></data>
+  <data name="RestorePasswordHint" xml:space="preserve"><value>Heslo, se kterým byla záloha vytvořena.</value></data>
+  <data name="TargetTitle" xml:space="preserve"><value>Kam soubory obnovit</value></data>
+  <data name="TargetHint" xml:space="preserve"><value>Vznikne zde nová složka. Existující soubory se nikdy nepřepisují.</value></data>
+  <data name="StartRestore" xml:space="preserve"><value>Obnovit</value></data>
+  <data name="RestoreComplete" xml:space="preserve"><value>Záloha je obnovená</value></data>
+  <data name="RestoreResultDetail" xml:space="preserve"><value>Souborů: {0}, složek: {1}, velikost: {2}</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Otevřít složku</value></data>
+  <data name="AnotherRestore" xml:space="preserve"><value>Další obnova</value></data>
+  <data name="FilterBackup" xml:space="preserve"><value>Zašifrované zálohy (*.age)|*.age|Všechny soubory (*.*)|*.*</value></data>
+  <data name="FilterNewBackup" xml:space="preserve"><value>Zašifrovaná záloha (*.age)|*.age</value></data>
+  <data name="SkipTitle" xml:space="preserve"><value>Tuto položku nelze zálohovat</value></data>
+  <data name="SkipQuestion" xml:space="preserve"><value>Můžete ji vynechat, ale záloha pak nebude úplná. Pokud je soubor otevřený v jiném programu, zrušte zálohu, program zavřete a začněte znovu.</value></data>
+  <data name="SkipItem" xml:space="preserve"><value>Vynechat</value></data>
+  <data name="SkipAll" xml:space="preserve"><value>Vynechat i všechny další takové položky</value></data>
+  <data name="CancelBackup" xml:space="preserve"><value>Zrušit zálohu</value></data>
+  <data name="ReasonLink" xml:space="preserve"><value>Odkaz, nenásleduje se</value></data>
+  <data name="ReasonUnreadable" xml:space="preserve"><value>Zamčené nebo nejde přečíst</value></data>
+  <data name="ReasonUnsupportedName" xml:space="preserve"><value>Položku s tímto názvem by na Windows nešlo obnovit</value></data>
+  <data name="CloseTitle" xml:space="preserve"><value>Zavřít Stowage?</value></data>
+  <data name="CloseQuestion" xml:space="preserve"><value>Operace ještě běží. Zavření aplikace ji zruší a odstraní nedokončené soubory.</value></data>
+  <data name="ErrorSourceNotFound" xml:space="preserve"><value>Vybraná složka nebo soubor neexistuje.</value></data>
+  <data name="ErrorSourceIsLink" xml:space="preserve"><value>Vybraná položka je jen odkaz. Vyberte složku nebo soubor, na který vede.</value></data>
+  <data name="ErrorSourceUnreadable" xml:space="preserve"><value>Vybranou položku nelze přečíst. Možná je otevřená v jiném programu, nebo k ní nemáte přístup.</value></data>
+  <data name="ErrorUnsupportedSourceName" xml:space="preserve"><value>Položku s tímto názvem by na Windows nešlo obnovit. Nejdřív ji přejmenujte.</value></data>
+  <data name="ErrorSourceChanged" xml:space="preserve"><value>Soubor se během zálohování změnil, proto záloha nevznikla. Zavřete programy, které ho používají, a zkuste to znovu.</value></data>
+  <data name="ErrorOutputExists" xml:space="preserve"><value>Tento soubor už existuje a nebude přepsán. Zvolte jiný název.</value></data>
+  <data name="ErrorUnfinishedOutputExists" xml:space="preserve"><value>V cestě je nedokončený soubor z přerušené zálohy. Smažte ho, nebo zvolte jiný název.</value></data>
+  <data name="ErrorOutputInsideSource" xml:space="preserve"><value>Zálohu nelze uložit do složky, která se zálohuje.</value></data>
+  <data name="ErrorFolderIsRedirected" xml:space="preserve"><value>Nové soubory ve složce AppData by Windows skryl před ostatními programy a při odinstalování Stowage by je smazal. Vyberte jinou složku.</value></data>
+  <data name="ErrorNotEnoughSpace" xml:space="preserve"><value>Na disku není dost volného místa.</value></data>
+  <data name="ErrorOutputTooLargeForDrive" xml:space="preserve"><value>Záloha je větší, než kolik tento disk dovolí pro jeden soubor (4 GB u formátu FAT32). Vyberte disk s formátem exFAT nebo NTFS.</value></data>
+  <data name="ErrorWriteFailed" xml:space="preserve"><value>Zápis selhal. Zkontrolujte, že je disk stále připojený a že na něj můžete ukládat.</value></data>
+  <data name="ErrorVerificationFailed" xml:space="preserve"><value>Uložený soubor neodpovídal původním datům, proto byl odstraněn. Disk může být vadný. Zkuste jiný.</value></data>
+  <data name="ErrorBackupUnreadable" xml:space="preserve"><value>Soubor se zálohou nelze přečíst.</value></data>
+  <data name="ErrorTargetNotFound" xml:space="preserve"><value>Složka pro obnovené soubory neexistuje.</value></data>
+  <data name="ErrorInvalidArchive" xml:space="preserve"><value>Soubor se podařilo dešifrovat, ale neobsahuje zálohu ze Stowage ani jiný archiv tar.</value></data>
+  <data name="ErrorUnsafeArchive" xml:space="preserve"><value>Záloha obsahuje položku, kterou není bezpečné obnovit, proto se neobnovilo nic.</value></data>
+  <data name="ErrorInvalidHeader" xml:space="preserve"><value>Toto není zašifrovaná záloha, nebo je poškozený začátek souboru.</value></data>
+  <data name="ErrorNotPassphraseEncrypted" xml:space="preserve"><value>Tento soubor je zašifrovaný klíčem, ne heslem. Stowage ho neumí otevřít.</value></data>
+  <data name="ErrorWorkFactorTooHigh" xml:space="preserve"><value>Otevření tohoto souboru by potřebovalo příliš mnoho paměti. Nevytvořilo ho Stowage.</value></data>
+  <data name="ErrorWrongPassphraseOrDamagedHeader" xml:space="preserve"><value>Heslo nesouhlasí, nebo je soubor poškozený.</value></data>
+  <data name="ErrorHeaderAuthenticationFailed" xml:space="preserve"><value>Heslo souhlasí, ale soubor je poškozený nebo upravený. Nic se neobnovilo.</value></data>
+  <data name="ErrorPayloadCorrupted" xml:space="preserve"><value>Heslo souhlasí, ale obsah souboru je poškozený nebo neúplný. Nic se neobnovilo.</value></data>
+  <data name="ErrorPayloadTruncated" xml:space="preserve"><value>Heslo souhlasí, ale chybí konec souboru. Nic se neobnovilo.</value></data>
+  <data name="ErrorTrailingData" xml:space="preserve"><value>Heslo souhlasí, ale na konci souboru jsou data navíc. Nic se neobnovilo.</value></data>
+  <data name="ErrorUnexpected" xml:space="preserve"><value>Došlo k neočekávané chybě: {0}</value></data>
+  <data name="PrintTitle" xml:space="preserve"><value>Heslo k zašifrované záloze</value></data>
+  <data name="PrintDate" xml:space="preserve"><value>Vytištěno: {0}</value></data>
+  <data name="PrintAdvice" xml:space="preserve"><value>Uložte tento list na bezpečné místo, odděleně od zálohy. Bez hesla data nikdo neobnoví.</value></data>
+  <data name="PrintSpelling" xml:space="preserve"><value>Slova se píšou malými písmeny a jsou spojená pomlčkami, bez mezer.</value></data>
+  <data name="PrintHowTo" xml:space="preserve"><value>Zálohu obnovíte v aplikaci Stowage, nebo libovolným nástrojem pro formát age (age-encryption.org) a následným rozbalením archivu tar.</value></data>
+  <data name="HelpTitle" xml:space="preserve"><value>O aplikaci Stowage</value></data>
+  <data name="HelpWhat" xml:space="preserve"><value>Co aplikace dělá</value></data>
+  <data name="HelpWhatText" xml:space="preserve"><value>Stowage zabalí jednu složku nebo soubor do jednoho zašifrovaného souboru. Ten potom znovu přečte, dešifruje a porovná s původními daty. Výsledek můžete uložit na USB disk nebo do cloudu. Každá záloha je úplná a nezávislá na ostatních. Původní soubory zůstávají v tomto počítači beze změny a nezašifrované.</value></data>
+  <data name="HelpLimits" xml:space="preserve"><value>Před čím nechrání</value></data>
+  <data name="HelpLimitsText" xml:space="preserve"><value>Slabé heslo lze uhodnout zkoušením. Ztracené heslo nelze zjistit. Záloha nechrání před škodlivým programem v tomto počítači, před smazáním ani před výměnou za starší zálohu. Velikost, název a čas vzniku souboru vidí každý, kdo ho má.</value></data>
+  <data name="HelpNotSaved" xml:space="preserve"><value>Co se neukládá</value></data>
+  <data name="HelpNotSavedText" xml:space="preserve"><value>Oprávnění souborů, atributy souborů (například Skrytý), alternativní datové proudy a cíle odkazů. Ukládají se názvy, časy poslední změny, struktura složek a obsah.</value></data>
+  <data name="HelpManual" xml:space="preserve"><value>Obnova bez Stowage</value></data>
+  <data name="HelpManualText" xml:space="preserve"><value>Zálohy používají otevřený formát age, takže na této aplikaci nejste závislí. S nástrojem age z webu age-encryption.org spusťte tyto příkazy:</value></data>
+  <data name="HelpManualWarning" xml:space="preserve"><value>První příkaz vytvoří soubor backup.tar, který není zašifrovaný. Až skončíte, smažte ho.</value></data>
+  <data name="HelpPrivacy" xml:space="preserve"><value>Soukromí</value></data>
+  <data name="HelpPrivacyText" xml:space="preserve"><value>Stowage se nepřipojuje k internetu a nesbírá žádná data. Vaše hesla nikdy neukládá.</value></data>
+  <data name="HelpNotices" xml:space="preserve"><value>Použité součásti</value></data>
+  <data name="HelpNoticesText" xml:space="preserve"><value>Stowage není s projektem age nijak spojené. Používá knihovnu BouncyCastle (licence MIT) a anglický seznam slov BIP-0039 (licence MIT).</value></data>
+  <data name="HelpVersion" xml:space="preserve"><value>Verze {0}, © Grata Luma</value></data>
+</root>

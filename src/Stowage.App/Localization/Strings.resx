@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TabBackup" xml:space="preserve"><value>Back up</value></data>
+  <data name="TabRestore" xml:space="preserve"><value>Restore</value></data>
+  <data name="Help" xml:space="preserve"><value>Help</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Folder…</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>File…</value></data>
+  <data name="Choose" xml:space="preserve"><value>Choose…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Keep open</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimize</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maximize</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Restore size</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="LanguageOfWindows" xml:space="preserve"><value>Same as Windows</value></data>
+  <data name="CopyFailed" xml:space="preserve"><value>The clipboard is used by another program. Try again.</value></data>
+  <data name="SourceTitle" xml:space="preserve"><value>What to back up</value></data>
+  <data name="SourceHint" xml:space="preserve"><value>Drag a folder or a file here, or choose it.</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Password</value></data>
+  <data name="PasswordHint" xml:space="preserve"><value>At least {0} characters. The safest choice is a generated password: {1} random words that you can print and keep in a safe place.</value></data>
+  <data name="Password" xml:space="preserve"><value>Password</value></data>
+  <data name="PasswordAgain" xml:space="preserve"><value>Password again</value></data>
+  <data name="ShowPassword" xml:space="preserve"><value>Show password</value></data>
+  <data name="Generate" xml:space="preserve"><value>Generate</value></data>
+  <data name="CopyPassword" xml:space="preserve"><value>Copy password</value></data>
+  <data name="PrintPassword" xml:space="preserve"><value>Print…</value></data>
+  <data name="PasswordSaved" xml:space="preserve"><value>I have saved this password in a safe place</value></data>
+  <data name="NeedPasswordSaved" xml:space="preserve"><value>Save the generated password first. Print it, copy it to a password manager, or write it down.</value></data>
+  <data name="OutputTitle" xml:space="preserve"><value>Where to save the backup</value></data>
+  <data name="OutputHint" xml:space="preserve"><value>For example a USB drive, or a folder that is synchronized with a cloud.</value></data>
+  <data name="StartBackup" xml:space="preserve"><value>Back up</value></data>
+  <data name="NeedSource" xml:space="preserve"><value>Choose what to back up.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Enter a password.</value></data>
+  <data name="NeedLongerPassword" xml:space="preserve"><value>The password is too short. It needs at least {0} characters.</value></data>
+  <data name="NeedSamePasswords" xml:space="preserve"><value>The passwords are not the same.</value></data>
+  <data name="NeedOutput" xml:space="preserve"><value>Choose where to save the backup.</value></data>
+  <data name="NeedBackupFile" xml:space="preserve"><value>Choose the backup to restore.</value></data>
+  <data name="NeedTarget" xml:space="preserve"><value>Choose where to restore the files.</value></data>
+  <data name="DropOnlyOne" xml:space="preserve"><value>Only one item can be backed up at a time. Put the items in one folder first.</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Counting files…</value></data>
+  <data name="AnalysisSummary" xml:space="preserve"><value>Files: {0}, folders: {1}, size: {2}</value></data>
+  <data name="AnalysisCloud" xml:space="preserve"><value>Files stored only in the cloud: {0} ({1}). They will be downloaded to this computer first.</value></data>
+  <data name="AnalysisLinks" xml:space="preserve"><value>Links that will be left out: {0}. Links are never followed.</value></data>
+  <data name="AnalysisProblems" xml:space="preserve"><value>Items that cannot be backed up: {0}. You will be asked about each of them.</value></data>
+  <data name="AnalysisSpace" xml:space="preserve"><value>Not enough free space. The backup needs {0}, but only {1} is available.</value></data>
+  <data name="AnalysisFileLimit" xml:space="preserve"><value>The backup would have {0}, but this drive uses the FAT32 format, which allows files up to 4 GB. Choose a drive with the exFAT or NTFS format.</value></data>
+  <data name="PhasePreparing" xml:space="preserve"><value>Preparing…</value></data>
+  <data name="PhaseEncrypting" xml:space="preserve"><value>Step 1 of 2: encrypting</value></data>
+  <data name="PhaseVerifying" xml:space="preserve"><value>Step 2 of 2: verifying</value></data>
+  <data name="PhaseRestoring" xml:space="preserve"><value>Decrypting and restoring</value></data>
+  <data name="PhaseCancelling" xml:space="preserve"><value>Cancelling…</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B KB MB GB TB</value></data>
+  <data name="ProgressBytes" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Progress" xml:space="preserve"><value>Progress</value></data>
+  <data name="BackupCancelled" xml:space="preserve"><value>The backup was cancelled. No file was created.</value></data>
+  <data name="RestoreCancelled" xml:space="preserve"><value>The restore was cancelled. No files were restored.</value></data>
+  <data name="BackupComplete" xml:space="preserve"><value>The backup is created and verified</value></data>
+  <data name="BackupIncomplete" xml:space="preserve"><value>The backup is verified, but it is not complete</value></data>
+  <data name="BackupIncompleteDetail" xml:space="preserve"><value>Items that are not in the backup: {0}</value></data>
+  <data name="BackupResultDetail" xml:space="preserve"><value>Files: {0}, folders: {1}, size of the backup: {2}</value></data>
+  <data name="EjectHint" xml:space="preserve"><value>If the backup is on a USB drive, use “Safely Remove Hardware” in Windows before you unplug it.</value></data>
+  <data name="ShowInFolder" xml:space="preserve"><value>Show in folder</value></data>
+  <data name="CopyFile" xml:space="preserve"><value>Copy file</value></data>
+  <data name="FileCopied" xml:space="preserve"><value>The file is in the clipboard. You can paste it into a folder.</value></data>
+  <data name="PasswordCopied" xml:space="preserve"><value>The password is in the clipboard.</value></data>
+  <data name="AnotherBackup" xml:space="preserve"><value>Another backup</value></data>
+  <data name="RestoreFileTitle" xml:space="preserve"><value>Which backup to restore</value></data>
+  <data name="RestoreFileHint" xml:space="preserve"><value>Drag an .age file here, or choose it.</value></data>
+  <data name="BackupSize" xml:space="preserve"><value>Size of the backup: {0}</value></data>
+  <data name="RestorePasswordHint" xml:space="preserve"><value>The password that was used to create the backup.</value></data>
+  <data name="TargetTitle" xml:space="preserve"><value>Where to restore the files</value></data>
+  <data name="TargetHint" xml:space="preserve"><value>A new folder will be created here. Existing files are never overwritten.</value></data>
+  <data name="StartRestore" xml:space="preserve"><value>Restore</value></data>
+  <data name="RestoreComplete" xml:space="preserve"><value>The backup is restored</value></data>
+  <data name="RestoreResultDetail" xml:space="preserve"><value>Files: {0}, folders: {1}, size: {2}</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Open folder</value></data>
+  <data name="AnotherRestore" xml:space="preserve"><value>Another restore</value></data>
+  <data name="FilterBackup" xml:space="preserve"><value>Encrypted backups (*.age)|*.age|All files (*.*)|*.*</value></data>
+  <data name="FilterNewBackup" xml:space="preserve"><value>Encrypted backup (*.age)|*.age</value></data>
+  <data name="SkipTitle" xml:space="preserve"><value>This item cannot be backed up</value></data>
+  <data name="SkipQuestion" xml:space="preserve"><value>You can leave it out, but the backup will not be complete. If the file is open in another program, cancel the backup, close the program and start again.</value></data>
+  <data name="SkipItem" xml:space="preserve"><value>Leave out</value></data>
+  <data name="SkipAll" xml:space="preserve"><value>Leave out all other such items too</value></data>
+  <data name="CancelBackup" xml:space="preserve"><value>Cancel backup</value></data>
+  <data name="ReasonLink" xml:space="preserve"><value>Link, not followed</value></data>
+  <data name="ReasonUnreadable" xml:space="preserve"><value>Locked or cannot be read</value></data>
+  <data name="ReasonUnsupportedName" xml:space="preserve"><value>This name could not be restored on Windows</value></data>
+  <data name="CloseTitle" xml:space="preserve"><value>Close Stowage?</value></data>
+  <data name="CloseQuestion" xml:space="preserve"><value>An operation is still running. Closing the application cancels it and removes its unfinished files.</value></data>
+  <data name="ErrorSourceNotFound" xml:space="preserve"><value>The selected folder or file does not exist.</value></data>
+  <data name="ErrorSourceIsLink" xml:space="preserve"><value>The selected item is only a link. Choose the folder or file it leads to.</value></data>
+  <data name="ErrorSourceUnreadable" xml:space="preserve"><value>The selected item cannot be read. It may be open in another program, or you may not have access to it.</value></data>
+  <data name="ErrorUnsupportedSourceName" xml:space="preserve"><value>An item with this name could not be restored on Windows. Rename it first.</value></data>
+  <data name="ErrorSourceChanged" xml:space="preserve"><value>A file changed while it was being backed up, so no backup was created. Close the programs that use it and try again.</value></data>
+  <data name="ErrorOutputExists" xml:space="preserve"><value>This file already exists and will not be overwritten. Choose another name.</value></data>
+  <data name="ErrorUnfinishedOutputExists" xml:space="preserve"><value>An unfinished file from an interrupted backup is in the way. Delete it, or choose another name.</value></data>
+  <data name="ErrorOutputInsideSource" xml:space="preserve"><value>The backup cannot be saved in the folder that is being backed up.</value></data>
+  <data name="ErrorFolderIsRedirected" xml:space="preserve"><value>Windows would hide new files in the AppData folder from other programs and delete them when Stowage is uninstalled. Choose another folder.</value></data>
+  <data name="ErrorNotEnoughSpace" xml:space="preserve"><value>There is not enough free space on the drive.</value></data>
+  <data name="ErrorOutputTooLargeForDrive" xml:space="preserve"><value>The backup is larger than this drive allows for one file (4 GB with the FAT32 format). Choose a drive with the exFAT or NTFS format.</value></data>
+  <data name="ErrorWriteFailed" xml:space="preserve"><value>Writing failed. Check that the drive is still connected and that you can save files there.</value></data>
+  <data name="ErrorVerificationFailed" xml:space="preserve"><value>The saved file did not match the original data, so it was removed. The drive may be faulty. Try another one.</value></data>
+  <data name="ErrorBackupUnreadable" xml:space="preserve"><value>The backup file cannot be read.</value></data>
+  <data name="ErrorTargetNotFound" xml:space="preserve"><value>The folder for the restored files does not exist.</value></data>
+  <data name="ErrorInvalidArchive" xml:space="preserve"><value>The file was decrypted, but it does not contain a backup made by Stowage or another tar archive.</value></data>
+  <data name="ErrorUnsafeArchive" xml:space="preserve"><value>The backup contains an item that is not safe to restore, so nothing was restored.</value></data>
+  <data name="ErrorInvalidHeader" xml:space="preserve"><value>This is not an encrypted backup, or the beginning of the file is damaged.</value></data>
+  <data name="ErrorNotPassphraseEncrypted" xml:space="preserve"><value>This file is encrypted with a key, not with a password. Stowage cannot open it.</value></data>
+  <data name="ErrorWorkFactorTooHigh" xml:space="preserve"><value>Opening this file would need too much memory. It was not created by Stowage.</value></data>
+  <data name="ErrorWrongPassphraseOrDamagedHeader" xml:space="preserve"><value>The password is not correct, or the file is damaged.</value></data>
+  <data name="ErrorHeaderAuthenticationFailed" xml:space="preserve"><value>The password is correct, but the file is damaged or was modified. Nothing was restored.</value></data>
+  <data name="ErrorPayloadCorrupted" xml:space="preserve"><value>The password is correct, but the content of the file is damaged or incomplete. Nothing was restored.</value></data>
+  <data name="ErrorPayloadTruncated" xml:space="preserve"><value>The password is correct, but the end of the file is missing. Nothing was restored.</value></data>
+  <data name="ErrorTrailingData" xml:space="preserve"><value>The password is correct, but the file has extra data at its end. Nothing was restored.</value></data>
+  <data name="ErrorUnexpected" xml:space="preserve"><value>An unexpected error occurred: {0}</value></data>
+  <data name="PrintTitle" xml:space="preserve"><value>Password for an encrypted backup</value></data>
+  <data name="PrintDate" xml:space="preserve"><value>Printed: {0}</value></data>
+  <data name="PrintAdvice" xml:space="preserve"><value>Keep this sheet in a safe place, separately from the backup. Without the password, nobody can restore the data.</value></data>
+  <data name="PrintSpelling" xml:space="preserve"><value>The words are written in lower case and joined with hyphens, without spaces.</value></data>
+  <data name="PrintHowTo" xml:space="preserve"><value>To restore the backup, use the application Stowage, or any tool for the age format (age-encryption.org) and then extract the tar archive.</value></data>
+  <data name="HelpTitle" xml:space="preserve"><value>About Stowage</value></data>
+  <data name="HelpWhat" xml:space="preserve"><value>What it does</value></data>
+  <data name="HelpWhatText" xml:space="preserve"><value>Stowage packs one folder or file into one encrypted file. It then reads the file back, decrypts it and compares it with the original data. You can store the result on a USB drive or in a cloud. Each backup is complete and independent of the others. Your original files stay unchanged and unencrypted on this computer.</value></data>
+  <data name="HelpLimits" xml:space="preserve"><value>What it does not protect against</value></data>
+  <data name="HelpLimitsText" xml:space="preserve"><value>A weak password can be guessed by trying. A lost password cannot be recovered. The backup does not protect against malicious software on this computer, against deletion, or against replacement with an older backup. Its size, name and time of creation are visible to anyone who has the file.</value></data>
+  <data name="HelpNotSaved" xml:space="preserve"><value>What is not saved</value></data>
+  <data name="HelpNotSavedText" xml:space="preserve"><value>File permissions, file attributes such as Hidden, alternate data streams, and targets of links. Names, times of the last change, folder structure and content are saved.</value></data>
+  <data name="HelpManual" xml:space="preserve"><value>Restoring without Stowage</value></data>
+  <data name="HelpManualText" xml:space="preserve"><value>Backups use the open age format, so you do not depend on this application. With the age tool from age-encryption.org, run these commands:</value></data>
+  <data name="HelpManualWarning" xml:space="preserve"><value>The first command creates the file backup.tar, which is not encrypted. Delete it when you are done.</value></data>
+  <data name="HelpPrivacy" xml:space="preserve"><value>Privacy</value></data>
+  <data name="HelpPrivacyText" xml:space="preserve"><value>Stowage does not connect to the internet and does not collect any data. It never saves your passwords.</value></data>
+  <data name="HelpNotices" xml:space="preserve"><value>Components</value></data>
+  <data name="HelpNoticesText" xml:space="preserve"><value>Stowage is not affiliated with the age project. It uses the BouncyCastle library (MIT license) and the English word list of BIP-0039 (MIT license).</value></data>
+  <data name="HelpVersion" xml:space="preserve"><value>Version {0}, © Grata Luma</value></data>
+</root>

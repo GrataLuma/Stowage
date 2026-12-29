@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+
+# Official age binaries used by the compatibility tests; downloaded from GitHub releases.
+tools/age/

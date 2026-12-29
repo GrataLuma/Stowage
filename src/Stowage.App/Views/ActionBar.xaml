@@ -1,0 +1,47 @@
+<UserControl x:Class="Stowage.App.Views.ActionBar"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="clr-namespace:Stowage.App.Views"
+             x:Name="Root" Focusable="False">
+    <!-- Always visible below the form: the last error, what is still missing, and the start button. -->
+    <Border>
+        <Border.Style>
+            <Style TargetType="Border">
+                <Setter Property="Padding" Value="32,8,32,24" />
+                <Setter Property="BorderBrush" Value="Transparent" />
+                <Setter Property="BorderThickness" Value="0,1,0,0" />
+                <Style.Triggers>
+                    <Trigger Property="v:Layout.IsCompact" Value="True">
+                        <Setter Property="Padding" Value="24,14,24,18" />
+                        <Setter Property="BorderBrush" Value="{DynamicResource Line}" />
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </Border.Style>
+        <StackPanel MaxWidth="1000">
+            <Border Visibility="{Binding Message, Converter={StaticResource VisibleWhen}}" CornerRadius="12" Padding="16,12" Margin="0,0,0,12" BorderThickness="1" BorderBrush="{DynamicResource Outline}">
+                <Border.Style>
+                    <Style TargetType="Border">
+                        <Setter Property="Background" Value="{DynamicResource Empty}" />
+                        <Setter Property="TextElement.Foreground" Value="{DynamicResource Ink}" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding IsError}" Value="True">
+                                <Setter Property="Background" Value="{DynamicResource ErrorGround}" />
+                                <Setter Property="TextElement.Foreground" Value="{DynamicResource Error}" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <DockPanel>
+                    <Path Data="{StaticResource MessageIcon}" Style="{StaticResource Icon}" Width="20" Height="20" Margin="0,0,12,0" VerticalAlignment="Top" />
+                    <TextBlock Text="{Binding Message}" Style="{StaticResource Body}" FontWeight="SemiBold" AutomationProperties.LiveSetting="Assertive" AutomationProperties.AutomationId="Message" />
+                </DockPanel>
+            </Border>
+            <DockPanel>
+                <Button DockPanel.Dock="Right" Content="{Binding StartText, ElementName=Root}" Command="{Binding StartCommand}" IsDefault="True" v:AutoFocus.IsEnabled="True"
+                        Style="{StaticResource PrimaryButton}" VerticalAlignment="Center" MinHeight="52" Padding="42,0" FontSize="17" AutomationProperties.AutomationId="Start" />
+                <TextBlock Text="{Binding Requirement}" Style="{StaticResource Hint}" VerticalAlignment="Center" Margin="0,0,20,0" AutomationProperties.AutomationId="Requirement" />
+            </DockPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

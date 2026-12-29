@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Stowage.App/Stowage.App.csproj" />
+    <Project Path="src/Stowage.Core/Stowage.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Stowage.App.Tests/Stowage.App.Tests.csproj" />
+    <Project Path="tests/Stowage.Core.Tests/Stowage.Core.Tests.csproj" />
+  </Folder>
+</Solution>

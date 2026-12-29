@@ -1,0 +1,62 @@
+<UserControl x:Class="Stowage.App.Views.RestoreView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:l="clr-namespace:Stowage.App.Localization"
+             xmlns:v="clr-namespace:Stowage.App.Views"
+             AllowDrop="True" Background="Transparent" DragOver="OnDragOver" DragLeave="OnDragLeave" Drop="OnDrop">
+    <Grid>
+        <DockPanel Visibility="{Binding IsForm, Converter={StaticResource VisibleWhen}}">
+            <v:ActionBar DockPanel.Dock="Bottom" StartText="{l:Text StartRestore}" />
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+                <StackPanel Style="{StaticResource FormContent}">
+                    <Grid Grid.IsSharedSizeScope="True">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <v:PathCard Style="{StaticResource FirstCard}" Title="{l:Text RestoreFileTitle}" Hint="{l:Text RestoreFileHint}" Icon="{StaticResource LockIcon}" IsLocked="True" Path="{Binding BackupPath}" PathId="BackupFile"
+                                    Note="{Binding BackupSummary}" Error="{Binding BackupFileError}">
+                            <v:PathCard.Buttons>
+                                <Button Content="{l:Text ChooseFile}" Command="{Binding ChooseBackupCommand}" />
+                            </v:PathCard.Buttons>
+                        </v:PathCard>
+                        <Path Style="{StaticResource CardArrow}" />
+                        <v:PathCard Style="{StaticResource SecondCard}" Title="{l:Text TargetTitle}" Hint="{l:Text TargetHint}" Icon="{StaticResource FolderIcon}" Path="{Binding TargetPath}" PathId="Target">
+                            <v:PathCard.Buttons>
+                                <Button Content="{l:Text ChooseFolder}" Command="{Binding ChooseTargetCommand}" />
+                            </v:PathCard.Buttons>
+                        </v:PathCard>
+                    </Grid>
+
+                    <Border Style="{StaticResource Card}" Margin="0,16,0,0">
+                        <StackPanel>
+                            <TextBlock Text="{l:Text PasswordTitle}" Style="{StaticResource Heading}" />
+                            <TextBlock Text="{l:Text RestorePasswordHint}" Style="{StaticResource Hint}" Margin="0,2,0,0" />
+                            <v:PasswordField Password="{Binding Password}" IsRevealed="{Binding IsPasswordVisible}" Label="{l:Text Password}" HasEye="True" Margin="0,14,0,0"
+                                             v:Field.IsInvalid="{Binding IsPasswordRejected}" />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+
+        <v:ProgressView />
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False" Visibility="{Binding IsFinished, Converter={StaticResource VisibleWhen}}">
+            <StackPanel Style="{StaticResource CenteredContent}">
+                <v:ResultHeader Title="{l:Text RestoreComplete}" />
+                <TextBox Text="{Binding ResultPath, Mode=OneWay}" Style="{StaticResource SelectableText}" FontSize="16" AutomationProperties.Name="{l:Text TargetTitle}" AutomationProperties.AutomationId="ResultPath" />
+                <TextBlock Text="{Binding ResultDetail}" Style="{StaticResource Hint}" Margin="0,2,0,0" AutomationProperties.AutomationId="ResultDetail" />
+                <WrapPanel Margin="0,18,0,0">
+                    <Button Content="{l:Text OpenFolder}" Command="{Binding OpenFolderCommand}" v:AutoFocus.IsEnabled="True" Style="{StaticResource PrimaryButton}" Margin="0,0,8,8" />
+                    <Button Content="{l:Text AnotherRestore}" Command="{Binding AgainCommand}" Padding="24,0" Margin="0,0,0,8" AutomationProperties.AutomationId="Again" />
+                </WrapPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

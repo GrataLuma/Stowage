@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- The Fluent theme (ThemeMode) is still marked as experimental. -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <AssemblyName>Stowage</AssemblyName>
+    <RootNamespace>Stowage.App</RootNamespace>
+    <AssemblyTitle>Stowage</AssemblyTitle>
+    <Product>Stowage</Product>
+    <Company>Grata Luma</Company>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>cs;de;es;fr;it;pl;pt-BR;sk</SatelliteResourceLanguages>
+    <ApplicationIcon>..\..\assets\stowage.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Otherwise the first derivation of a key runs in unoptimized code and takes seconds longer. -->
+    <TieredCompilationQuickJitForLoops>false</TieredCompilationQuickJitForLoops>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\stowage.ico" Link="stowage.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Stowage.Core\Stowage.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Stowage.App.Tests" />
+  </ItemGroup>
+
+  <!-- A self-contained application distributes .NET and the libraries, and their licenses require a copy of the text. -->
+  <Target Name="PublishLicenses" AfterTargets="ComputeResolvedFilesToPublishList" Condition="'$(SelfContained)' == 'true'">
+    <ItemGroup>
+      <BouncyCastle Include="@(RuntimeCopyLocalItems)" Condition="'%(NuGetPackageId)' == 'BouncyCastle.Cryptography'" />
+      <DotNet Include="@(ResolvedRuntimePack)" Condition="'%(FrameworkName)' != 'Microsoft.AspNetCore.App'" />
+      <License Include="%(DotNet.PackageDirectory)\LICENSE*;%(DotNet.PackageDirectory)\THIRD-PARTY-NOTICES*" Folder="%(DotNet.FrameworkName)" />
+      <License Include="@(BouncyCastle->'%(RootDir)%(Directory)..\..\LICENSE.md')" Folder="BouncyCastle" />
+      <ResolvedFileToPublish Include="@(License)" RelativePath="Licenses\%(License.Folder)\%(Filename)%(Extension)" CopyToPublishDirectory="Always" />
+    </ItemGroup>
+  </Target>
+
+</Project>

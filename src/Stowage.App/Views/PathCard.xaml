@@ -1,0 +1,104 @@
+<UserControl x:Class="Stowage.App.Views.PathCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="clr-namespace:Stowage.App.Views"
+             x:Name="Root" BorderThickness="1" Focusable="False">
+    <UserControl.Template>
+        <!-- Without the border of the control, because the card has its own with round corners. -->
+        <ControlTemplate TargetType="UserControl">
+            <ContentPresenter />
+        </ControlTemplate>
+    </UserControl.Template>
+    <Border Style="{StaticResource Card}" BorderBrush="{Binding BorderBrush, ElementName=Root}" BorderThickness="{Binding BorderThickness, ElementName=Root}">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <!-- The rows are shared with the other card, so that the fields are at the same height. -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" SharedSizeGroup="Title" />
+                <RowDefinition Height="Auto" SharedSizeGroup="Hint" />
+                <RowDefinition Height="Auto" SharedSizeGroup="Path" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <!-- Takes the rest of a higher card, which would otherwise move the rows above by a few pixels. -->
+                <RowDefinition />
+            </Grid.RowDefinitions>
+
+            <DockPanel Grid.ColumnSpan="2">
+                <Border Width="48" Height="48" CornerRadius="15" Margin="0,0,14,0" BorderThickness="1" BorderBrush="{DynamicResource Outline}">
+                    <Border.Style>
+                        <Style TargetType="Border">
+                            <Setter Property="Background" Value="{DynamicResource Open}" />
+                            <Setter Property="TextElement.Foreground" Value="{DynamicResource OpenInk}" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsLocked, ElementName=Root}" Value="True">
+                                    <Setter Property="Background" Value="{DynamicResource Locked}" />
+                                    <Setter Property="TextElement.Foreground" Value="{DynamicResource LockedInk}" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Border.Style>
+                    <Path Data="{Binding Icon, ElementName=Root}" Style="{StaticResource Icon}" StrokeThickness="1.8" Stretch="None" Width="26" Height="26" />
+                </Border>
+                <TextBlock Text="{Binding Title, ElementName=Root}" Style="{StaticResource Heading}" VerticalAlignment="Center" />
+            </DockPanel>
+
+            <TextBlock Grid.Row="1" Grid.ColumnSpan="2" Text="{Binding Hint, ElementName=Root}" Margin="0,12,0,0">
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock" BasedOn="{StaticResource Hint}">
+                        <Style.Triggers>
+                            <Trigger Property="v:Layout.IsCompact" Value="True">
+                                <Setter Property="Visibility" Value="Collapsed" />
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+
+            <Grid Grid.Row="2" Margin="0,12,0,0">
+                <Grid.Style>
+                    <Style TargetType="Grid">
+                        <Setter Property="Grid.ColumnSpan" Value="2" />
+                        <Style.Triggers>
+                            <Trigger Property="v:Layout.IsCompact" Value="True">
+                                <Setter Property="Grid.ColumnSpan" Value="1" />
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </Grid.Style>
+                <TextBox Text="{Binding Path, ElementName=Root, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="{Binding Title, ElementName=Root}" AutomationProperties.HelpText="{Binding Hint, ElementName=Root}" AutomationProperties.AutomationId="{Binding PathId, ElementName=Root}" />
+            </Grid>
+
+            <ContentPresenter Content="{Binding Buttons, ElementName=Root}">
+                <ContentPresenter.Style>
+                    <Style TargetType="ContentPresenter">
+                        <Setter Property="Grid.Row" Value="3" />
+                        <Setter Property="Grid.ColumnSpan" Value="2" />
+                        <Setter Property="Margin" Value="0,8,0,0" />
+                        <Style.Triggers>
+                            <Trigger Property="v:Layout.IsCompact" Value="True">
+                                <Setter Property="Grid.Row" Value="2" />
+                                <Setter Property="Grid.Column" Value="1" />
+                                <Setter Property="Grid.ColumnSpan" Value="1" />
+                                <Setter Property="Margin" Value="8,12,0,0" />
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </ContentPresenter.Style>
+            </ContentPresenter>
+
+            <StackPanel Grid.Row="4" Grid.ColumnSpan="2" Margin="0,12,0,0" Visibility="{Binding Note, ElementName=Root, Converter={StaticResource VisibleWhen}}">
+                <TextBlock Text="{Binding Note, ElementName=Root}" Style="{StaticResource Body}" FontWeight="SemiBold" AutomationProperties.AutomationId="{Binding PathId, ElementName=Root, StringFormat={}{0}Note}" />
+                <TextBlock Text="{Binding Details, ElementName=Root}" Style="{StaticResource Hint}" Margin="0,4,0,0" AutomationProperties.AutomationId="{Binding PathId, ElementName=Root, StringFormat={}{0}Details}"
+                           Visibility="{Binding Details, ElementName=Root, Converter={StaticResource VisibleWhen}}" />
+                <ProgressBar IsIndeterminate="{Binding IsBusy, ElementName=Root}" Foreground="{DynamicResource Accent}" Margin="0,8,0,0" AutomationProperties.Name="{Binding Note, ElementName=Root}"
+                             Visibility="{Binding IsBusy, ElementName=Root, Converter={StaticResource VisibleWhen}}" />
+            </StackPanel>
+            <TextBlock Grid.Row="5" Grid.ColumnSpan="2" Text="{Binding Error, ElementName=Root}" Style="{StaticResource Body}" FontWeight="SemiBold" Foreground="{DynamicResource Error}" Margin="0,12,0,0"
+                       Visibility="{Binding Error, ElementName=Root, Converter={StaticResource VisibleWhen}}" AutomationProperties.LiveSetting="Polite" AutomationProperties.AutomationId="{Binding PathId, ElementName=Root, StringFormat={}{0}Error}" />
+        </Grid>
+    </Border>
+</UserControl>

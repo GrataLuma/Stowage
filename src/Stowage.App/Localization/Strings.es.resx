@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TabBackup" xml:space="preserve"><value>Crear copia</value></data>
+  <data name="TabRestore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="Help" xml:space="preserve"><value>Ayuda</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Carpeta…</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>Archivo…</value></data>
+  <data name="Choose" xml:space="preserve"><value>Elegir…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Close" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Mantener abierto</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimizar</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maximizar</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Restaurar tamaño</value></data>
+  <data name="Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="LanguageOfWindows" xml:space="preserve"><value>Como Windows</value></data>
+  <data name="CopyFailed" xml:space="preserve"><value>Otro programa está usando el portapapeles. Inténtelo de nuevo.</value></data>
+  <data name="SourceTitle" xml:space="preserve"><value>Qué quiere copiar</value></data>
+  <data name="SourceHint" xml:space="preserve"><value>Arrastre aquí una carpeta o un archivo, o elíjalo.</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Contraseña</value></data>
+  <data name="PasswordHint" xml:space="preserve"><value>Al menos {0} caracteres. Lo más seguro es una contraseña generada: {1} palabras al azar que puede imprimir y guardar en un lugar seguro.</value></data>
+  <data name="Password" xml:space="preserve"><value>Contraseña</value></data>
+  <data name="PasswordAgain" xml:space="preserve"><value>Repetir la contraseña</value></data>
+  <data name="ShowPassword" xml:space="preserve"><value>Mostrar la contraseña</value></data>
+  <data name="Generate" xml:space="preserve"><value>Generar</value></data>
+  <data name="CopyPassword" xml:space="preserve"><value>Copiar la contraseña</value></data>
+  <data name="PrintPassword" xml:space="preserve"><value>Imprimir…</value></data>
+  <data name="PasswordSaved" xml:space="preserve"><value>He guardado esta contraseña en un lugar seguro</value></data>
+  <data name="NeedPasswordSaved" xml:space="preserve"><value>Guarde primero la contraseña generada. Imprímala, cópiela en un gestor de contraseñas o anótela.</value></data>
+  <data name="OutputTitle" xml:space="preserve"><value>Dónde guardar la copia de seguridad</value></data>
+  <data name="OutputHint" xml:space="preserve"><value>Por ejemplo, en una unidad USB o en una carpeta que se sincroniza con la nube.</value></data>
+  <data name="StartBackup" xml:space="preserve"><value>Crear copia</value></data>
+  <data name="NeedSource" xml:space="preserve"><value>Elija qué quiere copiar.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Escriba una contraseña.</value></data>
+  <data name="NeedLongerPassword" xml:space="preserve"><value>La contraseña es demasiado corta. Debe tener al menos {0} caracteres.</value></data>
+  <data name="NeedSamePasswords" xml:space="preserve"><value>Las contraseñas no coinciden.</value></data>
+  <data name="NeedOutput" xml:space="preserve"><value>Elija dónde guardar la copia de seguridad.</value></data>
+  <data name="NeedBackupFile" xml:space="preserve"><value>Elija la copia de seguridad que quiere restaurar.</value></data>
+  <data name="NeedTarget" xml:space="preserve"><value>Elija dónde restaurar los archivos.</value></data>
+  <data name="DropOnlyOne" xml:space="preserve"><value>Solo se puede copiar un elemento a la vez. Ponga primero los elementos en una misma carpeta.</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Contando archivos…</value></data>
+  <data name="AnalysisSummary" xml:space="preserve"><value>Archivos: {0}, carpetas: {1}, tamaño: {2}</value></data>
+  <data name="AnalysisCloud" xml:space="preserve"><value>Archivos guardados solo en la nube: {0} ({1}). Primero se descargarán a este equipo.</value></data>
+  <data name="AnalysisLinks" xml:space="preserve"><value>Enlaces que se omitirán: {0}. Los enlaces nunca se siguen.</value></data>
+  <data name="AnalysisProblems" xml:space="preserve"><value>Elementos que no se pueden copiar: {0}. La aplicación preguntará por cada uno.</value></data>
+  <data name="AnalysisSpace" xml:space="preserve"><value>No hay suficiente espacio libre. La copia de seguridad necesita {0}, pero solo hay {1} disponibles.</value></data>
+  <data name="AnalysisFileLimit" xml:space="preserve"><value>La copia de seguridad ocuparía {0}, pero esta unidad usa el formato FAT32, que solo permite archivos de hasta 4 GB. Elija una unidad con formato exFAT o NTFS.</value></data>
+  <data name="PhasePreparing" xml:space="preserve"><value>Preparando…</value></data>
+  <data name="PhaseEncrypting" xml:space="preserve"><value>Paso 1 de 2: cifrado</value></data>
+  <data name="PhaseVerifying" xml:space="preserve"><value>Paso 2 de 2: comprobación</value></data>
+  <data name="PhaseRestoring" xml:space="preserve"><value>Descifrado y restauración</value></data>
+  <data name="PhaseCancelling" xml:space="preserve"><value>Cancelando…</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B KB MB GB TB</value></data>
+  <data name="ProgressBytes" xml:space="preserve"><value>{0} de {1}</value></data>
+  <data name="Progress" xml:space="preserve"><value>Progreso</value></data>
+  <data name="BackupCancelled" xml:space="preserve"><value>La copia de seguridad se ha cancelado. No se ha creado ningún archivo.</value></data>
+  <data name="RestoreCancelled" xml:space="preserve"><value>La restauración se ha cancelado. No se ha restaurado ningún archivo.</value></data>
+  <data name="BackupComplete" xml:space="preserve"><value>La copia de seguridad está creada y comprobada</value></data>
+  <data name="BackupIncomplete" xml:space="preserve"><value>La copia de seguridad está comprobada, pero no está completa</value></data>
+  <data name="BackupIncompleteDetail" xml:space="preserve"><value>Elementos que faltan en la copia de seguridad: {0}</value></data>
+  <data name="BackupResultDetail" xml:space="preserve"><value>Archivos: {0}, carpetas: {1}, tamaño de la copia de seguridad: {2}</value></data>
+  <data name="EjectHint" xml:space="preserve"><value>Si la copia de seguridad está en una unidad USB, use «Quitar hardware de forma segura» en Windows antes de desconectarla.</value></data>
+  <data name="ShowInFolder" xml:space="preserve"><value>Mostrar en la carpeta</value></data>
+  <data name="CopyFile" xml:space="preserve"><value>Copiar el archivo</value></data>
+  <data name="FileCopied" xml:space="preserve"><value>El archivo está en el portapapeles. Puede pegarlo en una carpeta.</value></data>
+  <data name="PasswordCopied" xml:space="preserve"><value>La contraseña está en el portapapeles.</value></data>
+  <data name="AnotherBackup" xml:space="preserve"><value>Otra copia de seguridad</value></data>
+  <data name="RestoreFileTitle" xml:space="preserve"><value>Qué copia de seguridad quiere restaurar</value></data>
+  <data name="RestoreFileHint" xml:space="preserve"><value>Arrastre aquí un archivo .age, o elíjalo.</value></data>
+  <data name="BackupSize" xml:space="preserve"><value>Tamaño de la copia de seguridad: {0}</value></data>
+  <data name="RestorePasswordHint" xml:space="preserve"><value>La contraseña con la que se creó la copia de seguridad.</value></data>
+  <data name="TargetTitle" xml:space="preserve"><value>Dónde restaurar los archivos</value></data>
+  <data name="TargetHint" xml:space="preserve"><value>Aquí se creará una carpeta nueva. Los archivos existentes nunca se sobrescriben.</value></data>
+  <data name="StartRestore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="RestoreComplete" xml:space="preserve"><value>La copia de seguridad está restaurada</value></data>
+  <data name="RestoreResultDetail" xml:space="preserve"><value>Archivos: {0}, carpetas: {1}, tamaño: {2}</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Abrir la carpeta</value></data>
+  <data name="AnotherRestore" xml:space="preserve"><value>Otra restauración</value></data>
+  <data name="FilterBackup" xml:space="preserve"><value>Copias de seguridad cifradas (*.age)|*.age|Todos los archivos (*.*)|*.*</value></data>
+  <data name="FilterNewBackup" xml:space="preserve"><value>Copia de seguridad cifrada (*.age)|*.age</value></data>
+  <data name="SkipTitle" xml:space="preserve"><value>Este elemento no se puede copiar</value></data>
+  <data name="SkipQuestion" xml:space="preserve"><value>Puede omitirlo, pero entonces la copia de seguridad no estará completa. Si el archivo está abierto en otro programa, cancele la copia, cierre el programa y empiece de nuevo.</value></data>
+  <data name="SkipItem" xml:space="preserve"><value>Omitir</value></data>
+  <data name="SkipAll" xml:space="preserve"><value>Omitir también todos los demás elementos de este tipo</value></data>
+  <data name="CancelBackup" xml:space="preserve"><value>Cancelar la copia</value></data>
+  <data name="ReasonLink" xml:space="preserve"><value>Enlace, no se sigue</value></data>
+  <data name="ReasonUnreadable" xml:space="preserve"><value>Bloqueado o no se puede leer</value></data>
+  <data name="ReasonUnsupportedName" xml:space="preserve"><value>Un elemento con este nombre no se podría restaurar en Windows</value></data>
+  <data name="CloseTitle" xml:space="preserve"><value>¿Cerrar Stowage?</value></data>
+  <data name="CloseQuestion" xml:space="preserve"><value>Todavía hay una operación en curso. Si cierra la aplicación, se cancelará y se eliminarán sus archivos sin terminar.</value></data>
+  <data name="ErrorSourceNotFound" xml:space="preserve"><value>La carpeta o el archivo elegido no existe.</value></data>
+  <data name="ErrorSourceIsLink" xml:space="preserve"><value>El elemento elegido es solo un enlace. Elija la carpeta o el archivo al que lleva.</value></data>
+  <data name="ErrorSourceUnreadable" xml:space="preserve"><value>No se puede leer el elemento elegido. Puede que esté abierto en otro programa o que usted no tenga acceso a él.</value></data>
+  <data name="ErrorUnsupportedSourceName" xml:space="preserve"><value>Un elemento con este nombre no se podría restaurar en Windows. Cámbiele primero el nombre.</value></data>
+  <data name="ErrorSourceChanged" xml:space="preserve"><value>Un archivo cambió durante la copia, por lo que no se ha creado la copia de seguridad. Cierre los programas que lo usan e inténtelo de nuevo.</value></data>
+  <data name="ErrorOutputExists" xml:space="preserve"><value>Este archivo ya existe y no se sobrescribirá. Elija otro nombre.</value></data>
+  <data name="ErrorUnfinishedOutputExists" xml:space="preserve"><value>Hay un archivo sin terminar de una copia de seguridad interrumpida que lo impide. Elimínelo o elija otro nombre.</value></data>
+  <data name="ErrorOutputInsideSource" xml:space="preserve"><value>La copia de seguridad no se puede guardar en la carpeta que se está copiando.</value></data>
+  <data name="ErrorFolderIsRedirected" xml:space="preserve"><value>Windows ocultaría a otros programas los archivos nuevos de la carpeta AppData y los eliminaría al desinstalar Stowage. Elija otra carpeta.</value></data>
+  <data name="ErrorNotEnoughSpace" xml:space="preserve"><value>No hay suficiente espacio libre en la unidad.</value></data>
+  <data name="ErrorOutputTooLargeForDrive" xml:space="preserve"><value>La copia de seguridad supera el tamaño que esta unidad permite para un archivo (4 GB con el formato FAT32). Elija una unidad con formato exFAT o NTFS.</value></data>
+  <data name="ErrorWriteFailed" xml:space="preserve"><value>Error de escritura. Compruebe que la unidad sigue conectada y que puede guardar archivos en ella.</value></data>
+  <data name="ErrorVerificationFailed" xml:space="preserve"><value>El archivo guardado no coincidía con los datos originales, por lo que se ha eliminado. La unidad puede estar defectuosa. Pruebe con otra.</value></data>
+  <data name="ErrorBackupUnreadable" xml:space="preserve"><value>No se puede leer el archivo de la copia de seguridad.</value></data>
+  <data name="ErrorTargetNotFound" xml:space="preserve"><value>La carpeta para los archivos restaurados no existe.</value></data>
+  <data name="ErrorInvalidArchive" xml:space="preserve"><value>El archivo se ha descifrado, pero no contiene una copia de seguridad de Stowage ni otro archivo tar.</value></data>
+  <data name="ErrorUnsafeArchive" xml:space="preserve"><value>La copia de seguridad contiene un elemento que no es seguro restaurar, por lo que no se ha restaurado nada.</value></data>
+  <data name="ErrorInvalidHeader" xml:space="preserve"><value>Esto no es una copia de seguridad cifrada, o el principio del archivo está dañado.</value></data>
+  <data name="ErrorNotPassphraseEncrypted" xml:space="preserve"><value>Este archivo está cifrado con una clave, no con una contraseña. Stowage no puede abrirlo.</value></data>
+  <data name="ErrorWorkFactorTooHigh" xml:space="preserve"><value>Abrir este archivo requeriría demasiada memoria. No se creó con Stowage.</value></data>
+  <data name="ErrorWrongPassphraseOrDamagedHeader" xml:space="preserve"><value>La contraseña no es correcta, o el archivo está dañado.</value></data>
+  <data name="ErrorHeaderAuthenticationFailed" xml:space="preserve"><value>La contraseña es correcta, pero el archivo está dañado o se ha modificado. No se ha restaurado nada.</value></data>
+  <data name="ErrorPayloadCorrupted" xml:space="preserve"><value>La contraseña es correcta, pero el contenido del archivo está dañado o incompleto. No se ha restaurado nada.</value></data>
+  <data name="ErrorPayloadTruncated" xml:space="preserve"><value>La contraseña es correcta, pero falta el final del archivo. No se ha restaurado nada.</value></data>
+  <data name="ErrorTrailingData" xml:space="preserve"><value>La contraseña es correcta, pero hay datos de más al final del archivo. No se ha restaurado nada.</value></data>
+  <data name="ErrorUnexpected" xml:space="preserve"><value>Se ha producido un error inesperado: {0}</value></data>
+  <data name="PrintTitle" xml:space="preserve"><value>Contraseña de una copia de seguridad cifrada</value></data>
+  <data name="PrintDate" xml:space="preserve"><value>Impreso: {0}</value></data>
+  <data name="PrintAdvice" xml:space="preserve"><value>Guarde esta hoja en un lugar seguro, separada de la copia de seguridad. Sin la contraseña, nadie puede restaurar los datos.</value></data>
+  <data name="PrintSpelling" xml:space="preserve"><value>Las palabras se escriben en minúsculas y unidas con guiones, sin espacios.</value></data>
+  <data name="PrintHowTo" xml:space="preserve"><value>Para restaurar la copia de seguridad, use la aplicación Stowage o cualquier herramienta para el formato age (age-encryption.org) y extraiga después el archivo tar.</value></data>
+  <data name="HelpTitle" xml:space="preserve"><value>Acerca de Stowage</value></data>
+  <data name="HelpWhat" xml:space="preserve"><value>Qué hace</value></data>
+  <data name="HelpWhatText" xml:space="preserve"><value>Stowage empaqueta una carpeta o un archivo en un único archivo cifrado. Después vuelve a leerlo, lo descifra y lo compara con los datos originales. Puede guardar el resultado en una unidad USB o en la nube. Cada copia de seguridad está completa y es independiente de las demás. Sus archivos originales permanecen en este equipo sin cambios y sin cifrar.</value></data>
+  <data name="HelpLimits" xml:space="preserve"><value>De qué no protege</value></data>
+  <data name="HelpLimitsText" xml:space="preserve"><value>Una contraseña débil se puede adivinar probando. Una contraseña perdida no se puede recuperar. La copia de seguridad no protege del software malicioso en este equipo, ni de que se elimine, ni de que se sustituya por una copia más antigua. Su tamaño, su nombre y su fecha de creación son visibles para cualquiera que tenga el archivo.</value></data>
+  <data name="HelpNotSaved" xml:space="preserve"><value>Qué no se guarda</value></data>
+  <data name="HelpNotSavedText" xml:space="preserve"><value>Los permisos de los archivos, los atributos de archivo como Oculto, los flujos de datos alternativos y los destinos de los enlaces. Sí se guardan los nombres, las fechas de la última modificación, la estructura de carpetas y el contenido.</value></data>
+  <data name="HelpManual" xml:space="preserve"><value>Restaurar sin Stowage</value></data>
+  <data name="HelpManualText" xml:space="preserve"><value>Las copias de seguridad usan el formato abierto age, así que no depende de esta aplicación. Con la herramienta age de age-encryption.org, ejecute estos comandos:</value></data>
+  <data name="HelpManualWarning" xml:space="preserve"><value>El primer comando crea el archivo backup.tar, que no está cifrado. Elimínelo cuando termine.</value></data>
+  <data name="HelpPrivacy" xml:space="preserve"><value>Privacidad</value></data>
+  <data name="HelpPrivacyText" xml:space="preserve"><value>Stowage no se conecta a Internet y no recopila ningún dato. Nunca guarda sus contraseñas.</value></data>
+  <data name="HelpNotices" xml:space="preserve"><value>Componentes</value></data>
+  <data name="HelpNoticesText" xml:space="preserve"><value>Stowage no está afiliado al proyecto age. Usa la biblioteca BouncyCastle (licencia MIT) y la lista de palabras en inglés BIP-0039 (licencia MIT).</value></data>
+  <data name="HelpVersion" xml:space="preserve"><value>Versión {0}, © Grata Luma</value></data>
+</root>

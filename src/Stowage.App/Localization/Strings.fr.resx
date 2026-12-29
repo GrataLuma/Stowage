@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TabBackup" xml:space="preserve"><value>Sauvegarder</value></data>
+  <data name="TabRestore" xml:space="preserve"><value>Restaurer</value></data>
+  <data name="Help" xml:space="preserve"><value>Aide</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Dossier…</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>Fichier…</value></data>
+  <data name="Choose" xml:space="preserve"><value>Choisir…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Close" xml:space="preserve"><value>Fermer</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Laisser ouvert</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Réduire</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Agrandir</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Restaurer la taille</value></data>
+  <data name="Language" xml:space="preserve"><value>Langue</value></data>
+  <data name="LanguageOfWindows" xml:space="preserve"><value>Comme Windows</value></data>
+  <data name="CopyFailed" xml:space="preserve"><value>Le presse-papiers est utilisé par un autre programme. Réessayez.</value></data>
+  <data name="SourceTitle" xml:space="preserve"><value>Que faut-il sauvegarder ?</value></data>
+  <data name="SourceHint" xml:space="preserve"><value>Faites glisser un dossier ou un fichier ici, ou choisissez-le.</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Mot de passe</value></data>
+  <data name="PasswordHint" xml:space="preserve"><value>Au moins {0} caractères. Le plus sûr est un mot de passe généré : {1} mots aléatoires que vous pouvez imprimer et conserver en lieu sûr.</value></data>
+  <data name="Password" xml:space="preserve"><value>Mot de passe</value></data>
+  <data name="PasswordAgain" xml:space="preserve"><value>Confirmer le mot de passe</value></data>
+  <data name="ShowPassword" xml:space="preserve"><value>Afficher le mot de passe</value></data>
+  <data name="Generate" xml:space="preserve"><value>Générer</value></data>
+  <data name="CopyPassword" xml:space="preserve"><value>Copier le mot de passe</value></data>
+  <data name="PrintPassword" xml:space="preserve"><value>Imprimer…</value></data>
+  <data name="PasswordSaved" xml:space="preserve"><value>J’ai conservé ce mot de passe en lieu sûr</value></data>
+  <data name="NeedPasswordSaved" xml:space="preserve"><value>Conservez d’abord le mot de passe généré. Imprimez-le, copiez-le dans un gestionnaire de mots de passe ou notez-le.</value></data>
+  <data name="OutputTitle" xml:space="preserve"><value>Où enregistrer la sauvegarde ?</value></data>
+  <data name="OutputHint" xml:space="preserve"><value>Par exemple sur un disque USB ou dans un dossier synchronisé avec un cloud.</value></data>
+  <data name="StartBackup" xml:space="preserve"><value>Sauvegarder</value></data>
+  <data name="NeedSource" xml:space="preserve"><value>Choisissez ce que vous voulez sauvegarder.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Saisissez un mot de passe.</value></data>
+  <data name="NeedLongerPassword" xml:space="preserve"><value>Le mot de passe est trop court. Il doit contenir au moins {0} caractères.</value></data>
+  <data name="NeedSamePasswords" xml:space="preserve"><value>Les mots de passe ne sont pas identiques.</value></data>
+  <data name="NeedOutput" xml:space="preserve"><value>Choisissez où enregistrer la sauvegarde.</value></data>
+  <data name="NeedBackupFile" xml:space="preserve"><value>Choisissez la sauvegarde à restaurer.</value></data>
+  <data name="NeedTarget" xml:space="preserve"><value>Choisissez où restaurer les fichiers.</value></data>
+  <data name="DropOnlyOne" xml:space="preserve"><value>Un seul élément peut être sauvegardé à la fois. Placez d’abord les éléments dans un même dossier.</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Comptage des fichiers…</value></data>
+  <data name="AnalysisSummary" xml:space="preserve"><value>Fichiers : {0}, dossiers : {1}, taille : {2}</value></data>
+  <data name="AnalysisCloud" xml:space="preserve"><value>Fichiers stockés uniquement dans le cloud : {0} ({1}). Ils seront d’abord téléchargés sur cet ordinateur.</value></data>
+  <data name="AnalysisLinks" xml:space="preserve"><value>Liens qui seront ignorés : {0}. Les liens ne sont jamais suivis.</value></data>
+  <data name="AnalysisProblems" xml:space="preserve"><value>Éléments impossibles à sauvegarder : {0}. L’application vous interrogera pour chacun d’eux.</value></data>
+  <data name="AnalysisSpace" xml:space="preserve"><value>Espace libre insuffisant. La sauvegarde nécessite {0}, mais seulement {1} sont disponibles.</value></data>
+  <data name="AnalysisFileLimit" xml:space="preserve"><value>La sauvegarde ferait {0}, mais ce disque utilise le format FAT32, qui limite les fichiers à 4 Go. Choisissez un disque au format exFAT ou NTFS.</value></data>
+  <data name="PhasePreparing" xml:space="preserve"><value>Préparation…</value></data>
+  <data name="PhaseEncrypting" xml:space="preserve"><value>Étape 1 sur 2 : chiffrement</value></data>
+  <data name="PhaseVerifying" xml:space="preserve"><value>Étape 2 sur 2 : vérification</value></data>
+  <data name="PhaseRestoring" xml:space="preserve"><value>Déchiffrement et restauration</value></data>
+  <data name="PhaseCancelling" xml:space="preserve"><value>Annulation…</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>o Ko Mo Go To</value></data>
+  <data name="ProgressBytes" xml:space="preserve"><value>{0} sur {1}</value></data>
+  <data name="Progress" xml:space="preserve"><value>Progression</value></data>
+  <data name="BackupCancelled" xml:space="preserve"><value>La sauvegarde a été annulée. Aucun fichier n’a été créé.</value></data>
+  <data name="RestoreCancelled" xml:space="preserve"><value>La restauration a été annulée. Aucun fichier n’a été restauré.</value></data>
+  <data name="BackupComplete" xml:space="preserve"><value>La sauvegarde est créée et vérifiée</value></data>
+  <data name="BackupIncomplete" xml:space="preserve"><value>La sauvegarde est vérifiée, mais elle est incomplète</value></data>
+  <data name="BackupIncompleteDetail" xml:space="preserve"><value>Éléments absents de la sauvegarde : {0}</value></data>
+  <data name="BackupResultDetail" xml:space="preserve"><value>Fichiers : {0}, dossiers : {1}, taille de la sauvegarde : {2}</value></data>
+  <data name="EjectHint" xml:space="preserve"><value>Si la sauvegarde se trouve sur un disque USB, utilisez « Retirer le périphérique en toute sécurité » dans Windows avant de le débrancher.</value></data>
+  <data name="ShowInFolder" xml:space="preserve"><value>Afficher dans le dossier</value></data>
+  <data name="CopyFile" xml:space="preserve"><value>Copier le fichier</value></data>
+  <data name="FileCopied" xml:space="preserve"><value>Le fichier est dans le presse-papiers. Vous pouvez le coller dans un dossier.</value></data>
+  <data name="PasswordCopied" xml:space="preserve"><value>Le mot de passe est dans le presse-papiers.</value></data>
+  <data name="AnotherBackup" xml:space="preserve"><value>Autre sauvegarde</value></data>
+  <data name="RestoreFileTitle" xml:space="preserve"><value>Quelle sauvegarde faut-il restaurer ?</value></data>
+  <data name="RestoreFileHint" xml:space="preserve"><value>Faites glisser un fichier .age ici, ou choisissez-le.</value></data>
+  <data name="BackupSize" xml:space="preserve"><value>Taille de la sauvegarde : {0}</value></data>
+  <data name="RestorePasswordHint" xml:space="preserve"><value>Le mot de passe utilisé pour créer la sauvegarde.</value></data>
+  <data name="TargetTitle" xml:space="preserve"><value>Où restaurer les fichiers ?</value></data>
+  <data name="TargetHint" xml:space="preserve"><value>Un nouveau dossier sera créé ici. Les fichiers existants ne sont jamais remplacés.</value></data>
+  <data name="StartRestore" xml:space="preserve"><value>Restaurer</value></data>
+  <data name="RestoreComplete" xml:space="preserve"><value>La sauvegarde est restaurée</value></data>
+  <data name="RestoreResultDetail" xml:space="preserve"><value>Fichiers : {0}, dossiers : {1}, taille : {2}</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Ouvrir le dossier</value></data>
+  <data name="AnotherRestore" xml:space="preserve"><value>Autre restauration</value></data>
+  <data name="FilterBackup" xml:space="preserve"><value>Sauvegardes chiffrées (*.age)|*.age|Tous les fichiers (*.*)|*.*</value></data>
+  <data name="FilterNewBackup" xml:space="preserve"><value>Sauvegarde chiffrée (*.age)|*.age</value></data>
+  <data name="SkipTitle" xml:space="preserve"><value>Cet élément ne peut pas être sauvegardé</value></data>
+  <data name="SkipQuestion" xml:space="preserve"><value>Vous pouvez l’ignorer, mais la sauvegarde sera alors incomplète. Si le fichier est ouvert dans un autre programme, annulez la sauvegarde, fermez le programme et recommencez.</value></data>
+  <data name="SkipItem" xml:space="preserve"><value>Ignorer</value></data>
+  <data name="SkipAll" xml:space="preserve"><value>Ignorer aussi tous les autres éléments de ce type</value></data>
+  <data name="CancelBackup" xml:space="preserve"><value>Annuler la sauvegarde</value></data>
+  <data name="ReasonLink" xml:space="preserve"><value>Lien, non suivi</value></data>
+  <data name="ReasonUnreadable" xml:space="preserve"><value>Verrouillé ou illisible</value></data>
+  <data name="ReasonUnsupportedName" xml:space="preserve"><value>Un élément portant ce nom ne pourrait pas être restauré sous Windows</value></data>
+  <data name="CloseTitle" xml:space="preserve"><value>Fermer Stowage ?</value></data>
+  <data name="CloseQuestion" xml:space="preserve"><value>Une opération est encore en cours. Si vous fermez l’application, elle sera annulée et ses fichiers inachevés seront supprimés.</value></data>
+  <data name="ErrorSourceNotFound" xml:space="preserve"><value>Le dossier ou le fichier choisi n’existe pas.</value></data>
+  <data name="ErrorSourceIsLink" xml:space="preserve"><value>L’élément choisi n’est qu’un lien. Choisissez le dossier ou le fichier vers lequel il mène.</value></data>
+  <data name="ErrorSourceUnreadable" xml:space="preserve"><value>L’élément choisi ne peut pas être lu. Il est peut-être ouvert dans un autre programme, ou vous n’y avez pas accès.</value></data>
+  <data name="ErrorUnsupportedSourceName" xml:space="preserve"><value>Un élément portant ce nom ne pourrait pas être restauré sous Windows. Renommez-le d’abord.</value></data>
+  <data name="ErrorSourceChanged" xml:space="preserve"><value>Un fichier a changé pendant la sauvegarde, donc aucune sauvegarde n’a été créée. Fermez les programmes qui l’utilisent et réessayez.</value></data>
+  <data name="ErrorOutputExists" xml:space="preserve"><value>Ce fichier existe déjà et ne sera pas remplacé. Choisissez un autre nom.</value></data>
+  <data name="ErrorUnfinishedOutputExists" xml:space="preserve"><value>Un fichier inachevé d’une sauvegarde interrompue bloque l’opération. Supprimez-le ou choisissez un autre nom.</value></data>
+  <data name="ErrorOutputInsideSource" xml:space="preserve"><value>La sauvegarde ne peut pas être enregistrée dans le dossier à sauvegarder.</value></data>
+  <data name="ErrorFolderIsRedirected" xml:space="preserve"><value>Windows masquerait aux autres programmes les nouveaux fichiers du dossier AppData et les supprimerait lors de la désinstallation de Stowage. Choisissez un autre dossier.</value></data>
+  <data name="ErrorNotEnoughSpace" xml:space="preserve"><value>L’espace libre sur le disque est insuffisant.</value></data>
+  <data name="ErrorOutputTooLargeForDrive" xml:space="preserve"><value>La sauvegarde dépasse la taille que ce disque autorise pour un fichier (4 Go avec le format FAT32). Choisissez un disque au format exFAT ou NTFS.</value></data>
+  <data name="ErrorWriteFailed" xml:space="preserve"><value>L’écriture a échoué. Vérifiez que le disque est toujours connecté et que vous pouvez y enregistrer des fichiers.</value></data>
+  <data name="ErrorVerificationFailed" xml:space="preserve"><value>Le fichier enregistré ne correspondait pas aux données d’origine, il a donc été supprimé. Le disque est peut-être défectueux. Essayez-en un autre.</value></data>
+  <data name="ErrorBackupUnreadable" xml:space="preserve"><value>Le fichier de sauvegarde ne peut pas être lu.</value></data>
+  <data name="ErrorTargetNotFound" xml:space="preserve"><value>Le dossier de destination des fichiers restaurés n’existe pas.</value></data>
+  <data name="ErrorInvalidArchive" xml:space="preserve"><value>Le fichier a été déchiffré, mais il ne contient ni une sauvegarde de Stowage ni une autre archive tar.</value></data>
+  <data name="ErrorUnsafeArchive" xml:space="preserve"><value>La sauvegarde contient un élément dont la restauration n’est pas sûre. Rien n’a donc été restauré.</value></data>
+  <data name="ErrorInvalidHeader" xml:space="preserve"><value>Ce fichier n’est pas une sauvegarde chiffrée, ou son début est endommagé.</value></data>
+  <data name="ErrorNotPassphraseEncrypted" xml:space="preserve"><value>Ce fichier est chiffré avec une clé, pas avec un mot de passe. Stowage ne peut pas l’ouvrir.</value></data>
+  <data name="ErrorWorkFactorTooHigh" xml:space="preserve"><value>L’ouverture de ce fichier demanderait trop de mémoire. Il n’a pas été créé par Stowage.</value></data>
+  <data name="ErrorWrongPassphraseOrDamagedHeader" xml:space="preserve"><value>Le mot de passe est incorrect, ou le fichier est endommagé.</value></data>
+  <data name="ErrorHeaderAuthenticationFailed" xml:space="preserve"><value>Le mot de passe est correct, mais le fichier est endommagé ou a été modifié. Rien n’a été restauré.</value></data>
+  <data name="ErrorPayloadCorrupted" xml:space="preserve"><value>Le mot de passe est correct, mais le contenu du fichier est endommagé ou incomplet. Rien n’a été restauré.</value></data>
+  <data name="ErrorPayloadTruncated" xml:space="preserve"><value>Le mot de passe est correct, mais la fin du fichier est manquante. Rien n’a été restauré.</value></data>
+  <data name="ErrorTrailingData" xml:space="preserve"><value>Le mot de passe est correct, mais le fichier contient des données en trop à la fin. Rien n’a été restauré.</value></data>
+  <data name="ErrorUnexpected" xml:space="preserve"><value>Une erreur inattendue s’est produite : {0}</value></data>
+  <data name="PrintTitle" xml:space="preserve"><value>Mot de passe d’une sauvegarde chiffrée</value></data>
+  <data name="PrintDate" xml:space="preserve"><value>Imprimé : {0}</value></data>
+  <data name="PrintAdvice" xml:space="preserve"><value>Conservez cette feuille en lieu sûr, séparément de la sauvegarde. Sans le mot de passe, personne ne peut restaurer les données.</value></data>
+  <data name="PrintSpelling" xml:space="preserve"><value>Les mots s’écrivent en minuscules et sont reliés par des traits d’union, sans espaces.</value></data>
+  <data name="PrintHowTo" xml:space="preserve"><value>Pour restaurer la sauvegarde, utilisez l’application Stowage, ou n’importe quel outil pour le format age (age-encryption.org), puis extrayez l’archive tar.</value></data>
+  <data name="HelpTitle" xml:space="preserve"><value>À propos de Stowage</value></data>
+  <data name="HelpWhat" xml:space="preserve"><value>Ce que fait l’application</value></data>
+  <data name="HelpWhatText" xml:space="preserve"><value>Stowage rassemble un dossier ou un fichier dans un seul fichier chiffré. Il relit ensuite ce fichier, le déchiffre et le compare aux données d’origine. Vous pouvez stocker le résultat sur un disque USB ou dans un cloud. Chaque sauvegarde est complète et indépendante des autres. Vos fichiers d’origine restent inchangés et non chiffrés sur cet ordinateur.</value></data>
+  <data name="HelpLimits" xml:space="preserve"><value>Ce contre quoi elle ne protège pas</value></data>
+  <data name="HelpLimitsText" xml:space="preserve"><value>Un mot de passe faible peut être deviné par essais successifs. Un mot de passe perdu ne peut pas être retrouvé. La sauvegarde ne protège pas contre un logiciel malveillant sur cet ordinateur, contre sa suppression, ni contre son remplacement par une sauvegarde plus ancienne. Sa taille, son nom et sa date de création sont visibles par toute personne qui possède le fichier.</value></data>
+  <data name="HelpNotSaved" xml:space="preserve"><value>Ce qui n’est pas enregistré</value></data>
+  <data name="HelpNotSavedText" xml:space="preserve"><value>Les autorisations des fichiers, les attributs de fichiers comme « Caché », les flux de données alternatifs et les cibles des liens. Les noms, les dates de dernière modification, la structure des dossiers et le contenu sont enregistrés.</value></data>
+  <data name="HelpManual" xml:space="preserve"><value>Restaurer sans Stowage</value></data>
+  <data name="HelpManualText" xml:space="preserve"><value>Les sauvegardes utilisent le format ouvert age, vous ne dépendez donc pas de cette application. Avec l’outil age du site age-encryption.org, exécutez ces commandes :</value></data>
+  <data name="HelpManualWarning" xml:space="preserve"><value>La première commande crée le fichier backup.tar, qui n’est pas chiffré. Supprimez-le lorsque vous avez terminé.</value></data>
+  <data name="HelpPrivacy" xml:space="preserve"><value>Confidentialité</value></data>
+  <data name="HelpPrivacyText" xml:space="preserve"><value>Stowage ne se connecte pas à Internet et ne collecte aucune donnée. Il n’enregistre jamais vos mots de passe.</value></data>
+  <data name="HelpNotices" xml:space="preserve"><value>Composants utilisés</value></data>
+  <data name="HelpNoticesText" xml:space="preserve"><value>Stowage n’est pas affilié au projet age. Il utilise la bibliothèque BouncyCastle (licence MIT) et la liste de mots anglais BIP-0039 (licence MIT).</value></data>
+  <data name="HelpVersion" xml:space="preserve"><value>Version {0}, © Grata Luma</value></data>
+</root>

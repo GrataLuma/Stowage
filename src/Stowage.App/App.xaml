@@ -1,0 +1,17 @@
+<Application x:Class="Stowage.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:i="clr-namespace:Stowage.App.Infrastructure"
+             ShutdownMode="OnMainWindowClose">
+    <!-- Infrastructure/Palette.cs adds the colors and the theme of Windows. -->
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <i:NotConverter x:Key="Not" />
+            <i:VisibilityConverter x:Key="VisibleWhen" />
+            <i:VisibilityConverter x:Key="HiddenWhen" Invert="True" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

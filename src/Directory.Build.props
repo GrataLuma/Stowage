@@ -1,0 +1,13 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- Of the application and of its package. The Store requires a higher version for each submission. -->
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- Otherwise the released files would contain the folders and the user name of the computer they were built on. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/src/</PathMap>
+  </PropertyGroup>
+
+</Project>

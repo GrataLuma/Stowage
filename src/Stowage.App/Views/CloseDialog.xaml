@@ -1,0 +1,14 @@
+<Window x:Class="Stowage.App.Views.CloseDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:Stowage.App.Localization"
+        Title="{l:Text CloseTitle}" Style="{StaticResource Dialog}" Width="480" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="28">
+        <TextBlock Text="{l:Text CloseTitle}" Style="{StaticResource Title}" FontSize="22" />
+        <TextBlock Text="{l:Text CloseQuestion}" Style="{StaticResource Body}" Margin="0,12,0,0" />
+        <WrapPanel HorizontalAlignment="Right" Margin="0,24,0,0">
+            <Button Content="{l:Text Close}" Click="OnClose" Padding="24,0" Margin="0,0,8,0" AutomationProperties.AutomationId="ConfirmClose" />
+            <Button Content="{l:Text KeepOpen}" IsCancel="True" IsDefault="True" Style="{StaticResource PrimaryButton}" AutomationProperties.AutomationId="KeepOpen" />
+        </WrapPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,41 @@
+<Window x:Class="Stowage.App.Views.HelpWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:Stowage.App.Localization"
+        xmlns:v="clr-namespace:Stowage.App.Views"
+        Title="{l:Text HelpTitle}" Icon="/Stowage;component/stowage.ico" Style="{StaticResource PlainWindow}" Width="640" Height="680" MinWidth="400" MinHeight="300"
+        ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+    <DockPanel>
+        <v:CaptionButtons DockPanel.Dock="Top" HorizontalAlignment="Right" IsCloseOnly="True" />
+        <TextBlock DockPanel.Dock="Top" Text="{l:Text HelpTitle}" Style="{StaticResource Title}" Margin="32,0,32,16" />
+        <Button DockPanel.Dock="Bottom" Content="{l:Text Close}" IsCancel="True" IsDefault="True" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Right" Margin="32,12,32,24" />
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="32,0,32,0">
+                <StackPanel.Resources>
+                    <Style x:Key="Section" TargetType="TextBlock" BasedOn="{StaticResource Heading}">
+                        <Setter Property="Margin" Value="0,0,0,4" />
+                    </Style>
+                    <Style x:Key="Paragraph" TargetType="TextBlock" BasedOn="{StaticResource Body}">
+                        <Setter Property="Margin" Value="0,0,0,20" />
+                    </Style>
+                </StackPanel.Resources>
+                <TextBlock Text="{l:Text HelpWhat}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpWhatText}" Style="{StaticResource Paragraph}" />
+                <TextBlock Text="{l:Text HelpLimits}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpLimitsText}" Style="{StaticResource Paragraph}" />
+                <TextBlock Text="{l:Text HelpNotSaved}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpNotSavedText}" Style="{StaticResource Paragraph}" />
+                <TextBlock Text="{l:Text HelpManual}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpManualText}" Style="{StaticResource Paragraph}" Margin="0,0,0,8" />
+                <TextBox IsReadOnly="True" FontFamily="{StaticResource CodeFont}" AcceptsReturn="True" Margin="0,0,0,8" AutomationProperties.Name="{l:Text HelpManual}"
+                         Text="age -d -o backup.tar backup.tar.age&#x0A;tar -xf backup.tar" />
+                <TextBlock Text="{l:Text HelpManualWarning}" Style="{StaticResource Paragraph}" />
+                <TextBlock Text="{l:Text HelpPrivacy}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpPrivacyText}" Style="{StaticResource Paragraph}" />
+                <TextBlock Text="{l:Text HelpNotices}" Style="{StaticResource Section}" />
+                <TextBlock Text="{l:Text HelpNoticesText}" Style="{StaticResource Paragraph}" />
+                <TextBlock x:Name="VersionText" Style="{StaticResource Hint}" />
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

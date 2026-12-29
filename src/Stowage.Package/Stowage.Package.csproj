@@ -1,0 +1,55 @@
+<!--
+  Creates the MSIX package for the Microsoft Store: dotnet build src/Stowage.Package
+  It is not a part of the solution, because it takes longer and only a release needs it.
+-->
+<Project>
+
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <WindowsSdkVersion>10.0.28000</WindowsSdkVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only the tools makepri and makeappx. -->
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="$(WindowsSdkVersion).3231" GeneratePathProperty="true" ExcludeAssets="all" />
+    <Image Include="Images\*.png" />
+  </ItemGroup>
+
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+
+  <PropertyGroup>
+    <!-- The Store reserves the fourth number for itself. -->
+    <MsixVersion>$(Version).0</MsixVersion>
+    <MsixFile>$(MSBuildProjectDirectory)\bin\Stowage_$(MsixVersion)_x64.msix</MsixFile>
+    <LayoutFolder>$(MSBuildProjectDirectory)\obj\layout</LayoutFolder>
+    <ResourceFolder>$(MSBuildProjectDirectory)\obj\resources</ResourceFolder>
+    <ToolFolder>$(PkgMicrosoft_Windows_SDK_BuildTools)\bin\$(WindowsSdkVersion).0\x64</ToolFolder>
+  </PropertyGroup>
+
+  <!-- There is nothing to compile, so this replaces the usual build. -->
+  <Target Name="Build">
+    <RemoveDir Directories="$(LayoutFolder);$(ResourceFolder)" />
+
+    <!-- The Store cannot install .NET, so the package includes it. -->
+    <Exec Command="&quot;$(DOTNET_HOST_PATH)&quot; publish ..\Stowage.App -c Release -r win-x64 --self-contained -p:DebugType=none -v quiet -o &quot;$(LayoutFolder)&quot;" />
+
+    <Copy SourceFiles="AppxManifest.xml" DestinationFolder="$(LayoutFolder)" />
+    <XmlPoke XmlInputPath="$(LayoutFolder)\AppxManifest.xml"
+             Namespaces="&lt;Namespace Prefix='m' Uri='http://schemas.microsoft.com/appx/manifest/foundation/windows10' /&gt;"
+             Query="/m:Package/m:Identity/@Version" Value="$(MsixVersion)" />
+    <Copy SourceFiles="@(Image)" DestinationFolder="$(LayoutFolder)\Images" />
+
+    <!-- From a separate folder, because the folders of the translations look like resources too. -->
+    <Copy SourceFiles="@(Image)" DestinationFolder="$(ResourceFolder)\Images" />
+    <Exec Command="&quot;$(ToolFolder)\makepri.exe&quot; new /pr &quot;$(ResourceFolder)&quot; /cf priconfig.xml /in GrataLuma.Stowage /of &quot;$(LayoutFolder)\resources.pri&quot; /o" StandardOutputImportance="low" />
+
+    <!-- Also checks the manifest. The Store signs the package. -->
+    <MakeDir Directories="$(MSBuildProjectDirectory)\bin" />
+    <Exec Command="&quot;$(ToolFolder)\makeappx.exe&quot; pack /d &quot;$(LayoutFolder)&quot; /p &quot;$(MsixFile)&quot; /o" StandardOutputImportance="low" />
+    <Message Importance="high" Text="$(MsixFile)" />
+  </Target>
+
+</Project>

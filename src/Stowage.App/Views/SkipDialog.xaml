@@ -1,0 +1,23 @@
+<Window x:Class="Stowage.App.Views.SkipDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:Stowage.App.Localization"
+        Title="Stowage" Style="{StaticResource Dialog}" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="28">
+        <TextBlock Text="{l:Text SkipTitle}" Style="{StaticResource Title}" FontSize="22" />
+        <Border Background="{DynamicResource Ground}" BorderBrush="{DynamicResource Outline}" BorderThickness="1" CornerRadius="12" Padding="16,12" Margin="0,16">
+            <StackPanel>
+                <TextBox x:Name="PathBox" Style="{StaticResource SelectableText}" MaxHeight="120" ScrollViewer.VerticalScrollBarVisibility="Auto" AutomationProperties.Name="{l:Text SkipTitle}" />
+                <TextBlock x:Name="ReasonText" Style="{StaticResource Hint}" />
+            </StackPanel>
+        </Border>
+        <TextBlock Text="{l:Text SkipQuestion}" Style="{StaticResource Body}" />
+        <CheckBox x:Name="AllBox" Margin="0,16,0,0" AutomationProperties.Name="{l:Text SkipAll}" AutomationProperties.AutomationId="SkipAll">
+            <TextBlock Text="{l:Text SkipAll}" Style="{StaticResource Body}" />
+        </CheckBox>
+        <WrapPanel HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button Content="{l:Text SkipItem}" Click="OnSkip" Padding="24,0" Margin="0,0,8,0" AutomationProperties.AutomationId="Skip" />
+            <Button Content="{l:Text CancelBackup}" IsCancel="True" IsDefault="True" Style="{StaticResource PrimaryButton}" AutomationProperties.AutomationId="CancelBackup" />
+        </WrapPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,2 @@
+# The age test vectors are binary-exact. Line ending conversion would break them.
+tests/Stowage.Core.Tests/TestData/age-cctv/** -text

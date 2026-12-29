@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TabBackup" xml:space="preserve"><value>Fazer backup</value></data>
+  <data name="TabRestore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="Help" xml:space="preserve"><value>Ajuda</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Pasta…</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>Arquivo…</value></data>
+  <data name="Choose" xml:space="preserve"><value>Escolher…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Close" xml:space="preserve"><value>Fechar</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Manter aberto</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimizar</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maximizar</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Restaurar tamanho</value></data>
+  <data name="Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="LanguageOfWindows" xml:space="preserve"><value>Igual ao Windows</value></data>
+  <data name="CopyFailed" xml:space="preserve"><value>A área de transferência está sendo usada por outro programa. Tente novamente.</value></data>
+  <data name="SourceTitle" xml:space="preserve"><value>Do que fazer backup</value></data>
+  <data name="SourceHint" xml:space="preserve"><value>Arraste uma pasta ou um arquivo para cá, ou escolha.</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Senha</value></data>
+  <data name="PasswordHint" xml:space="preserve"><value>Pelo menos {0} caracteres. A opção mais segura é uma senha gerada: {1} palavras aleatórias que você pode imprimir e guardar em um lugar seguro.</value></data>
+  <data name="Password" xml:space="preserve"><value>Senha</value></data>
+  <data name="PasswordAgain" xml:space="preserve"><value>Repita a senha</value></data>
+  <data name="ShowPassword" xml:space="preserve"><value>Mostrar a senha</value></data>
+  <data name="Generate" xml:space="preserve"><value>Gerar</value></data>
+  <data name="CopyPassword" xml:space="preserve"><value>Copiar a senha</value></data>
+  <data name="PrintPassword" xml:space="preserve"><value>Imprimir…</value></data>
+  <data name="PasswordSaved" xml:space="preserve"><value>Guardei esta senha em um lugar seguro</value></data>
+  <data name="NeedPasswordSaved" xml:space="preserve"><value>Guarde primeiro a senha gerada. Imprima, copie para um gerenciador de senhas ou anote.</value></data>
+  <data name="OutputTitle" xml:space="preserve"><value>Onde salvar o backup</value></data>
+  <data name="OutputHint" xml:space="preserve"><value>Por exemplo, em uma unidade USB ou em uma pasta sincronizada com a nuvem.</value></data>
+  <data name="StartBackup" xml:space="preserve"><value>Fazer backup</value></data>
+  <data name="NeedSource" xml:space="preserve"><value>Escolha do que fazer backup.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Digite uma senha.</value></data>
+  <data name="NeedLongerPassword" xml:space="preserve"><value>A senha é muito curta. Ela precisa ter pelo menos {0} caracteres.</value></data>
+  <data name="NeedSamePasswords" xml:space="preserve"><value>As senhas não são iguais.</value></data>
+  <data name="NeedOutput" xml:space="preserve"><value>Escolha onde salvar o backup.</value></data>
+  <data name="NeedBackupFile" xml:space="preserve"><value>Escolha o backup que será restaurado.</value></data>
+  <data name="NeedTarget" xml:space="preserve"><value>Escolha onde restaurar os arquivos.</value></data>
+  <data name="DropOnlyOne" xml:space="preserve"><value>Só é possível fazer backup de um item por vez. Primeiro coloque os itens em uma única pasta.</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Contando os arquivos…</value></data>
+  <data name="AnalysisSummary" xml:space="preserve"><value>Arquivos: {0}, pastas: {1}, tamanho: {2}</value></data>
+  <data name="AnalysisCloud" xml:space="preserve"><value>Arquivos que estão somente na nuvem: {0} ({1}). Primeiro eles serão baixados para este computador.</value></data>
+  <data name="AnalysisLinks" xml:space="preserve"><value>Links que serão ignorados: {0}. Os links nunca são seguidos.</value></data>
+  <data name="AnalysisProblems" xml:space="preserve"><value>Itens que não podem ser incluídos no backup: {0}. O aplicativo perguntará sobre cada um deles.</value></data>
+  <data name="AnalysisSpace" xml:space="preserve"><value>Não há espaço livre suficiente. O backup precisa de {0}, mas há somente {1} disponíveis.</value></data>
+  <data name="AnalysisFileLimit" xml:space="preserve"><value>O backup teria {0}, mas esta unidade usa o formato FAT32, que permite arquivos de até 4 GB. Escolha uma unidade com formato exFAT ou NTFS.</value></data>
+  <data name="PhasePreparing" xml:space="preserve"><value>Preparando…</value></data>
+  <data name="PhaseEncrypting" xml:space="preserve"><value>Etapa 1 de 2: criptografia</value></data>
+  <data name="PhaseVerifying" xml:space="preserve"><value>Etapa 2 de 2: verificação</value></data>
+  <data name="PhaseRestoring" xml:space="preserve"><value>Descriptografia e restauração</value></data>
+  <data name="PhaseCancelling" xml:space="preserve"><value>Cancelando…</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B KB MB GB TB</value></data>
+  <data name="ProgressBytes" xml:space="preserve"><value>{0} de {1}</value></data>
+  <data name="Progress" xml:space="preserve"><value>Progresso</value></data>
+  <data name="BackupCancelled" xml:space="preserve"><value>O backup foi cancelado. Nenhum arquivo foi criado.</value></data>
+  <data name="RestoreCancelled" xml:space="preserve"><value>A restauração foi cancelada. Nenhum arquivo foi restaurado.</value></data>
+  <data name="BackupComplete" xml:space="preserve"><value>O backup foi criado e verificado</value></data>
+  <data name="BackupIncomplete" xml:space="preserve"><value>O backup foi verificado, mas não está completo</value></data>
+  <data name="BackupIncompleteDetail" xml:space="preserve"><value>Itens que não estão no backup: {0}</value></data>
+  <data name="BackupResultDetail" xml:space="preserve"><value>Arquivos: {0}, pastas: {1}, tamanho do backup: {2}</value></data>
+  <data name="EjectHint" xml:space="preserve"><value>Se o backup estiver em uma unidade USB, use “Remover Hardware com Segurança” no Windows antes de desconectá-la.</value></data>
+  <data name="ShowInFolder" xml:space="preserve"><value>Mostrar na pasta</value></data>
+  <data name="CopyFile" xml:space="preserve"><value>Copiar o arquivo</value></data>
+  <data name="FileCopied" xml:space="preserve"><value>O arquivo está na área de transferência. Você pode colá-lo em uma pasta.</value></data>
+  <data name="PasswordCopied" xml:space="preserve"><value>A senha está na área de transferência.</value></data>
+  <data name="AnotherBackup" xml:space="preserve"><value>Outro backup</value></data>
+  <data name="RestoreFileTitle" xml:space="preserve"><value>Qual backup restaurar</value></data>
+  <data name="RestoreFileHint" xml:space="preserve"><value>Arraste um arquivo .age para cá, ou escolha.</value></data>
+  <data name="BackupSize" xml:space="preserve"><value>Tamanho do backup: {0}</value></data>
+  <data name="RestorePasswordHint" xml:space="preserve"><value>A senha usada para criar o backup.</value></data>
+  <data name="TargetTitle" xml:space="preserve"><value>Onde restaurar os arquivos</value></data>
+  <data name="TargetHint" xml:space="preserve"><value>Uma nova pasta será criada aqui. Os arquivos existentes nunca são substituídos.</value></data>
+  <data name="StartRestore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="RestoreComplete" xml:space="preserve"><value>O backup foi restaurado</value></data>
+  <data name="RestoreResultDetail" xml:space="preserve"><value>Arquivos: {0}, pastas: {1}, tamanho: {2}</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Abrir a pasta</value></data>
+  <data name="AnotherRestore" xml:space="preserve"><value>Outra restauração</value></data>
+  <data name="FilterBackup" xml:space="preserve"><value>Backups criptografados (*.age)|*.age|Todos os arquivos (*.*)|*.*</value></data>
+  <data name="FilterNewBackup" xml:space="preserve"><value>Backup criptografado (*.age)|*.age</value></data>
+  <data name="SkipTitle" xml:space="preserve"><value>Não é possível fazer backup deste item</value></data>
+  <data name="SkipQuestion" xml:space="preserve"><value>Você pode ignorá-lo, mas o backup não ficará completo. Se o arquivo estiver aberto em outro programa, cancele o backup, feche o programa e comece de novo.</value></data>
+  <data name="SkipItem" xml:space="preserve"><value>Ignorar</value></data>
+  <data name="SkipAll" xml:space="preserve"><value>Ignorar também todos os outros itens desse tipo</value></data>
+  <data name="CancelBackup" xml:space="preserve"><value>Cancelar o backup</value></data>
+  <data name="ReasonLink" xml:space="preserve"><value>Link, não é seguido</value></data>
+  <data name="ReasonUnreadable" xml:space="preserve"><value>Bloqueado ou não pode ser lido</value></data>
+  <data name="ReasonUnsupportedName" xml:space="preserve"><value>Um item com este nome não poderia ser restaurado no Windows</value></data>
+  <data name="CloseTitle" xml:space="preserve"><value>Fechar o Stowage?</value></data>
+  <data name="CloseQuestion" xml:space="preserve"><value>Uma operação ainda está em andamento. Se você fechar o aplicativo, ela será cancelada e os arquivos incompletos serão removidos.</value></data>
+  <data name="ErrorSourceNotFound" xml:space="preserve"><value>A pasta ou o arquivo escolhido não existe.</value></data>
+  <data name="ErrorSourceIsLink" xml:space="preserve"><value>O item escolhido é apenas um link. Escolha a pasta ou o arquivo para onde ele leva.</value></data>
+  <data name="ErrorSourceUnreadable" xml:space="preserve"><value>O item escolhido não pode ser lido. Talvez ele esteja aberto em outro programa ou você não tenha acesso a ele.</value></data>
+  <data name="ErrorUnsupportedSourceName" xml:space="preserve"><value>Um item com este nome não poderia ser restaurado no Windows. Primeiro mude o nome dele.</value></data>
+  <data name="ErrorSourceChanged" xml:space="preserve"><value>Um arquivo mudou durante o backup, por isso nenhum backup foi criado. Feche os programas que usam o arquivo e tente novamente.</value></data>
+  <data name="ErrorOutputExists" xml:space="preserve"><value>Este arquivo já existe e não será substituído. Escolha outro nome.</value></data>
+  <data name="ErrorUnfinishedOutputExists" xml:space="preserve"><value>Há um arquivo incompleto de um backup interrompido no caminho. Exclua-o ou escolha outro nome.</value></data>
+  <data name="ErrorOutputInsideSource" xml:space="preserve"><value>O backup não pode ser salvo na pasta da qual está sendo feito o backup.</value></data>
+  <data name="ErrorFolderIsRedirected" xml:space="preserve"><value>O Windows ocultaria de outros programas os arquivos novos na pasta AppData e os excluiria ao desinstalar o Stowage. Escolha outra pasta.</value></data>
+  <data name="ErrorNotEnoughSpace" xml:space="preserve"><value>Não há espaço livre suficiente na unidade.</value></data>
+  <data name="ErrorOutputTooLargeForDrive" xml:space="preserve"><value>O backup é maior do que esta unidade permite para um arquivo (4 GB com o formato FAT32). Escolha uma unidade com formato exFAT ou NTFS.</value></data>
+  <data name="ErrorWriteFailed" xml:space="preserve"><value>Falha na gravação. Verifique se a unidade continua conectada e se você pode salvar arquivos nela.</value></data>
+  <data name="ErrorVerificationFailed" xml:space="preserve"><value>O arquivo salvo não correspondia aos dados originais, por isso foi removido. A unidade pode estar com defeito. Tente outra.</value></data>
+  <data name="ErrorBackupUnreadable" xml:space="preserve"><value>O arquivo de backup não pode ser lido.</value></data>
+  <data name="ErrorTargetNotFound" xml:space="preserve"><value>A pasta para os arquivos restaurados não existe.</value></data>
+  <data name="ErrorInvalidArchive" xml:space="preserve"><value>O arquivo foi descriptografado, mas não contém um backup do Stowage nem outro arquivo tar.</value></data>
+  <data name="ErrorUnsafeArchive" xml:space="preserve"><value>O backup contém um item que não é seguro restaurar, por isso nada foi restaurado.</value></data>
+  <data name="ErrorInvalidHeader" xml:space="preserve"><value>Este não é um backup criptografado, ou o início do arquivo está danificado.</value></data>
+  <data name="ErrorNotPassphraseEncrypted" xml:space="preserve"><value>Este arquivo está criptografado com uma chave, não com uma senha. O Stowage não pode abri-lo.</value></data>
+  <data name="ErrorWorkFactorTooHigh" xml:space="preserve"><value>Abrir este arquivo exigiria memória demais. Ele não foi criado pelo Stowage.</value></data>
+  <data name="ErrorWrongPassphraseOrDamagedHeader" xml:space="preserve"><value>A senha não está correta, ou o arquivo está danificado.</value></data>
+  <data name="ErrorHeaderAuthenticationFailed" xml:space="preserve"><value>A senha está correta, mas o arquivo está danificado ou foi modificado. Nada foi restaurado.</value></data>
+  <data name="ErrorPayloadCorrupted" xml:space="preserve"><value>A senha está correta, mas o conteúdo do arquivo está danificado ou incompleto. Nada foi restaurado.</value></data>
+  <data name="ErrorPayloadTruncated" xml:space="preserve"><value>A senha está correta, mas falta o final do arquivo. Nada foi restaurado.</value></data>
+  <data name="ErrorTrailingData" xml:space="preserve"><value>A senha está correta, mas há dados a mais no final do arquivo. Nada foi restaurado.</value></data>
+  <data name="ErrorUnexpected" xml:space="preserve"><value>Ocorreu um erro inesperado: {0}</value></data>
+  <data name="PrintTitle" xml:space="preserve"><value>Senha de um backup criptografado</value></data>
+  <data name="PrintDate" xml:space="preserve"><value>Impresso: {0}</value></data>
+  <data name="PrintAdvice" xml:space="preserve"><value>Guarde esta folha em um lugar seguro, separada do backup. Sem a senha, ninguém pode restaurar os dados.</value></data>
+  <data name="PrintSpelling" xml:space="preserve"><value>As palavras são escritas em letras minúsculas e unidas por hifens, sem espaços.</value></data>
+  <data name="PrintHowTo" xml:space="preserve"><value>Para restaurar o backup, use o aplicativo Stowage ou qualquer ferramenta para o formato age (age-encryption.org) e depois extraia o arquivo tar.</value></data>
+  <data name="HelpTitle" xml:space="preserve"><value>Sobre o Stowage</value></data>
+  <data name="HelpWhat" xml:space="preserve"><value>O que ele faz</value></data>
+  <data name="HelpWhatText" xml:space="preserve"><value>O Stowage reúne uma pasta ou um arquivo em um único arquivo criptografado. Depois ele lê o arquivo novamente, descriptografa e compara com os dados originais. Você pode guardar o resultado em uma unidade USB ou na nuvem. Cada backup é completo e independente dos outros. Seus arquivos originais continuam neste computador, sem alterações e sem criptografia.</value></data>
+  <data name="HelpLimits" xml:space="preserve"><value>Do que ele não protege</value></data>
+  <data name="HelpLimitsText" xml:space="preserve"><value>Uma senha fraca pode ser descoberta por tentativas. Uma senha perdida não pode ser recuperada. O backup não protege contra programas maliciosos neste computador, contra a exclusão nem contra a troca por um backup mais antigo. O tamanho, o nome e a data de criação são visíveis para qualquer pessoa que tenha o arquivo.</value></data>
+  <data name="HelpNotSaved" xml:space="preserve"><value>O que não é salvo</value></data>
+  <data name="HelpNotSavedText" xml:space="preserve"><value>Permissões de arquivos, atributos de arquivo como Oculto, fluxos de dados alternativos e destinos de links. São salvos os nomes, as datas da última modificação, a estrutura das pastas e o conteúdo.</value></data>
+  <data name="HelpManual" xml:space="preserve"><value>Restaurar sem o Stowage</value></data>
+  <data name="HelpManualText" xml:space="preserve"><value>Os backups usam o formato aberto age, por isso você não depende deste aplicativo. Com a ferramenta age, de age-encryption.org, execute estes comandos:</value></data>
+  <data name="HelpManualWarning" xml:space="preserve"><value>O primeiro comando cria o arquivo backup.tar, que não é criptografado. Exclua-o quando terminar.</value></data>
+  <data name="HelpPrivacy" xml:space="preserve"><value>Privacidade</value></data>
+  <data name="HelpPrivacyText" xml:space="preserve"><value>O Stowage não se conecta à Internet e não coleta nenhum dado. Ele nunca salva suas senhas.</value></data>
+  <data name="HelpNotices" xml:space="preserve"><value>Componentes</value></data>
+  <data name="HelpNoticesText" xml:space="preserve"><value>O Stowage não é afiliado ao projeto age. Ele usa a biblioteca BouncyCastle (licença MIT) e a lista de palavras em inglês BIP-0039 (licença MIT).</value></data>
+  <data name="HelpVersion" xml:space="preserve"><value>Versão {0}, © Grata Luma</value></data>
+</root>
