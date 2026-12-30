@@ -6,6 +6,8 @@ Encrypted backups for Windows. Choose a folder or a file, enter a password, and 
 store on a USB drive or in a cloud. Stowage reads the finished file back, decrypts it and compares it with the original
 data before it tells you that the backup is done.
 
+**[Get Stowage from the Microsoft Store](https://apps.microsoft.com/detail/9MWPPF84QCHC)** for free.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/backup-dark.png">
   <img src="docs/images/backup-light.png" alt="The window of Stowage: what to back up, where to save the backup, and the password">
@@ -26,7 +28,7 @@ data before it tells you that the backup is done.
 - Works offline. It has no account, no advertising and no analytics. See the [privacy policy](PRIVACY.md).
 - Speaks English, Czech, French, German, Italian, Polish, Brazilian Portuguese, Slovak and Spanish.
 
-Stowage needs Windows 10 version 22H2 or Windows 11. The release in the Microsoft Store is being prepared.
+Stowage needs Windows 10 version 22H2 or Windows 11.
 
 ## Restoring without Stowage
 
